@@ -10,7 +10,7 @@ Não é um chat solto que corrige frases. É um curso que lembra de você:
 - conhece os **erros típicos de brasileiros** (falsos cognatos, "I have 25 years", "explain me"...) e explica de onde cada um vem;
 - **lembra dos seus erros e do seu vocabulário** e traz de volta em intervalos espaçados (1, 3, 7, 16 e 35 dias), fazendo você lembrar antes de mostrar a resposta;
 - gera uma **lição de casa interativa em HTML** feita com os erros da própria aula, incluindo tradução de ida e volta;
-- **exporta frases para o Anki**, prontas para importar;
+- faz a **revisão diária estilo Anki aqui na conversa**, cartão por cartão, e corrige a frase inteira que você escreve (ou exporta para o Anki, se preferir);
 - monta uma **rotina semanal** de estudo fora das aulas (séries, podcasts, leitura, shadowing) com o tempo que você tem;
 - acompanha sua **evolução em notas**, aula a aula;
 - tem objetivos prontos: **entrevista de emprego em tecnologia**, **trabalho e reuniões**, **provas** (IELTS, TOEFL, Cambridge), **fluência no dia a dia** e **começar do zero**.
@@ -48,7 +48,7 @@ O professor procura o progresso primeiro na pasta da conversa e depois em `~/.pr
 ├── aulas/            ← o registro de cada aula: Aula1.md, Aula2.md...
 ├── licoes/           ← lições de casa em HTML
 ├── briefing.md       ← o último texto gerado para aula por voz no celular
-└── anki/             ← frases exportadas para o Anki
+└── anki/             ← frases exportadas para o Anki (/ingles:anki exportar)
 ```
 
 ### Atualizar
@@ -78,7 +78,7 @@ Digite `/ingles` para ver todos na lista de comandos.
 | `/ingles:salvar` | Salva a aula que você acabou de ter |
 | `/ingles:briefing` | Gera um texto para ter a aula por voz no celular |
 | `/ingles:licao` | Gera a lição de casa ou corrige a que você fez |
-| `/ingles:anki` | Exporta frases e vocabulário para o Anki |
+| `/ingles:anki` | Revisão espaçada estilo Anki aqui na conversa (`/ingles:anki exportar` gera o arquivo para o Anki) |
 | `/ingles:rotina` | Monta ou ajusta sua rotina de estudo |
 | `/ingles:agenda` | Lê sua agenda, sugere onde encaixar aulas, lições e rotina, e cria as tarefas |
 | `/ingles:progresso` | Mostra sua evolução |

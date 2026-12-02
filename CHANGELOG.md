@@ -4,6 +4,14 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [1.2.0] - 2026-12-02
+
+### Adicionado
+- `/ingles:anki` agora faz a revisão espaçada na própria conversa, estilo Anki: até 10 cartões vencidos por vez (os mais atrasados primeiro), a pessoa escreve a frase inteira antes de ver a resposta, a nota decide o estágio e as novas datas vão para o progresso. Sem app de fora, o que resolve quem não quer pagar o Anki no iPhone.
+
+### Alterado
+- A exportação para o Anki passou para `/ingles:anki exportar`. O arquivo gerado é o mesmo de antes.
+
 ## [1.1.0] - 2026-12-02
 
 ### Adicionado

@@ -1,0 +1,21 @@
+# Changelog
+
+Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e as versões seguem o [versionamento semântico](https://semver.org/lang/pt-BR/) (as regras estão em [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## [Não lançado]
+
+### Adicionado
+- Professor de inglês com nivelamento pela fala, aulas em seis blocos (texto ou voz) e estilos acolhedor, equilibrado e exigente.
+- Política de correção por nível: triagem do que corrigir, sinal antes da resposta, padrões com regra e exemplos, level-ups.
+- Lista de erros típicos de falantes de português.
+- Aula por voz na mesma conversa do app do Claude: preparar por texto (`/ingles:aula`), falar por voz e salvar por texto (`/ingles:salvar`). Para o celular, briefing e relatório.
+- Cada aula fica numa conversa chamada `Aula - (DD/MM/AAAA)`.
+- `/ingles:shadowing`: sessão de shadowing por voz com trechos feitos do vocabulário e dos erros da pessoa.
+- Pasta do curso escolhida pela conversa: uma pasta ligada à conversa no app do Claude ou `~/.professor-ingles/`.
+- Plugin `ingles` com marketplace próprio, instalável pelo app do Claude e pelo Claude Code. `scripts/empacotar.ps1` gera o `.zip` do plugin para testes.
+- Revisão espaçada do vocabulário e dos erros recorrentes, e exportação para o Anki.
+- Lição de casa interativa em HTML, com tradução de ida e volta.
+- Rotina semanal de estudo fora das aulas.
+- Objetivos: entrevista em tecnologia, trabalho e reuniões, provas, fluência e começar do zero.
+- Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
+- Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).

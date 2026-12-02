@@ -1,0 +1,12 @@
+{
+  "name": "professor-ingles",
+  "description": "Professor particular de inglês para brasileiros, para o app do Claude e o Claude Code.",
+  "owner": { "name": "João Abreu" },
+  "plugins": [
+    {
+      "name": "ingles",
+      "source": "./",
+      "description": "Professor particular de inglês para brasileiros, com aulas por texto ou voz e progresso salvo entre conversas."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+# Professor de Inglês
+
+Uma skill para agentes de IA (Claude Code, Cursor, Codex e outros) que funciona como um **professor particular de inglês** para quem fala português do Brasil, do zero ao avançado.
+
+Não é um chat solto que corrige frases. É um curso que lembra de você:
+
+- **faz um nivelamento** pela sua fala, não pelo que você acha que sabe, e monta o perfil com seu objetivo, seu trabalho e o que te trava;
+- **dá aulas de conversação** por texto ou **por voz**, sobre a sua vida, em blocos: aquecimento, revisão, tema do dia, um alvo de língua, fluência e fechamento;
+- **corrige do jeito que a pesquisa mostra que funciona**: só interrompe o que quebra o sentido, dá primeiro uma chance de você mesmo se corrigir, agrupa os erros por padrão e sempre ensina a regra com exemplos;
+- conhece os **erros típicos de brasileiros** (falsos cognatos, "I have 25 years", "explain me"...) e explica de onde cada um vem;
+- **lembra dos seus erros e do seu vocabulário** e traz de volta em intervalos espaçados (1, 3, 7, 16 e 35 dias), fazendo você lembrar antes de mostrar a resposta;
+- gera uma **lição de casa interativa em HTML** feita com os erros da própria aula, incluindo tradução de ida e volta;
+- **exporta frases para o Anki**, prontas para importar;
+- monta uma **rotina semanal** de estudo fora das aulas (séries, podcasts, leitura, shadowing) com o tempo que você tem;
+- acompanha sua **evolução em notas**, aula a aula;
+- tem objetivos prontos: **entrevista de emprego em tecnologia**, **trabalho e reuniões**, **provas** (IELTS, TOEFL, Cambridge), **fluência no dia a dia** e **começar do zero**.
+
+Tudo fica salvo numa pasta no seu computador, e cada conversa continua de onde a anterior parou.
+
+## Instalação
+
+O professor é um plugin chamado `ingles`. Uma instalação traz o professor e todos os atalhos.
+
+### No app do Claude (recomendado: tem modo de voz)
+
+1. Nas configurações, deixe ligada a criação e edição de arquivos (execução de código).
+2. Em **Customize > Plugins**, clique em **Add > Add marketplace** e cole `jg-abreu/professor-ingles`. Depois instale o plugin **ingles**.
+3. Crie uma pasta para o curso (por exemplo, `Documentos\Inglês`) e converse com o Claude **dentro dessa pasta**. É lá que ficam seu progresso, suas aulas e suas lições.
+
+Plugins instalados no app também aparecem no Claude Code da mesma conta. Os nomes dos menus podem mudar entre versões do app.
+
+### No Claude Code
+
+```
+/plugin marketplace add jg-abreu/professor-ingles
+/plugin install ingles@professor-ingles
+```
+
+O progresso fica em `~/.professor-ingles/`.
+
+### Atualizar
+
+O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md). Se o formato do seu progresso mudar, o professor atualiza o arquivo na próxima conversa sem apagar nada.
+
+## Como usar
+
+Basta conversar com o agente. Por exemplo:
+
+- "Quero aprender inglês, me dá uma aula"
+- "Vamos conversar em inglês, corrige meus erros"
+- "Tenho entrevista em inglês daqui a três semanas"
+- "Como eu estudo inglês sozinho no dia a dia?"
+
+Na primeira conversa ele faz o nivelamento (uns 5 minutos). Depois, é só pedir a aula.
+
+### Atalhos
+
+Digite `/ingles` para ver todos na lista de comandos.
+
+| Atalho | O que faz |
+|---|---|
+| `/ingles:nivelamento` | Faz ou refaz o nivelamento e o perfil |
+| `/ingles:aula` | Prepara e dá a aula, por texto ou por voz |
+| `/ingles:shadowing` | Prepara uma sessão de shadowing para fazer por voz |
+| `/ingles:salvar` | Salva a aula que você acabou de ter |
+| `/ingles:briefing` | Gera um texto para ter a aula por voz no celular |
+| `/ingles:licao` | Gera a lição de casa ou corrige a que você fez |
+| `/ingles:anki` | Exporta frases e vocabulário para o Anki |
+| `/ingles:rotina` | Monta ou ajusta sua rotina de estudo |
+| `/ingles:progresso` | Mostra sua evolução |
+| `/ingles:ajustar` | Muda estilo, duração da aula, objetivo ou quanto corrigir |
+| `/ingles:ajuda` | Lista os atalhos |
+
+Durante a aula: `/pt` explica em português · `/again` repete mais simples · `/harder` sobe a dificuldade · `/time` diz onde estamos · `/skip` pula o bloco · `end lesson` encerra.
+
+## Aula por voz
+
+Falar é o que mais treina a fluência. No app do Claude, numa conversa dentro da pasta do curso, tudo acontece na mesma conversa:
+
+1. **Digite** `/ingles:aula` (ou `/ingles:shadowing`). O professor lê seu progresso e escreve o plano da aula.
+2. **Ligue o modo de voz** e fale. Ele segue o plano que acabou de escrever. Para encerrar, diga *end lesson*.
+3. **Saia da voz e digite** `/ingles:salvar`. Ele lê a aula na própria conversa, salva o registro, gera a lição de casa e atualiza seu progresso.
+
+**No celular**, onde a conversa não tem acesso à pasta do curso: `/ingles:briefing` gera um texto com seu perfil e o plano da aula. Cole numa conversa nova, ligue a voz e, no fim, peça *"give me the lesson report"*. Depois, numa conversa dentro da pasta, digite `/ingles:salvar` e cole o relatório.
+
+Se você está começando do zero (A0 a A2), o professor recomenda as três primeiras aulas por texto: dá para reler e ir no seu ritmo.
+
+## O método
+
+O professor junta o que a pesquisa sobre aquisição de segunda língua mostra e o que os poliglotas fazem na prática:
+
+- **A conversa é a aula.** Você melhora tentando dizer coisas cada vez mais difíceis, não tendo artigos consertados. É ao tentar falar que você percebe o que falta (Merrill Swain).
+- **Quatro partes equilibradas** (Paul Nation): entender, falar com sentido, estudar a forma e ganhar fluência com o que já sabe.
+- **Você tenta se corrigir antes de receber a resposta.** Na meta-análise de Lyster e Saito (2010), isso rendeu mais do que só ouvir a forma certa, principalmente para iniciantes.
+- **Recuperação ativa e revisão espaçada:** tentar lembrar fixa mais do que reler, e revisar na hora certa evita esquecer.
+- **Fluência com o que já sabe:** atividades como o 4/3/2 (contar a mesma história três vezes, com menos tempo a cada vez).
+- **Técnicas de poliglotas:** muito input do seu interesse, frases em vez de palavras soltas, tradução de ida e volta, shadowing e rotina diária curta ("nunca zero").
+
+## Estrutura
+
+```
+.claude-plugin/
+├── plugin.json                      # o plugin "ingles"
+└── marketplace.json                 # o marketplace, para instalar pelo GitHub
+skills/
+├── professor-ingles/                # o professor
+│   ├── SKILL.md                     # instruções principais
+│   ├── references/
+│   │   ├── nivelamento.md           # perguntas e diagnóstico de nível
+│   │   ├── aula.md                  # os blocos da aula e as atividades
+│   │   ├── correcao.md              # política de correção por nível
+│   │   ├── interferencia-ptbr.md    # erros típicos de brasileiros
+│   │   ├── voz.md                   # aula por voz, briefing e relatório
+│   │   ├── revisao-espacada.md      # intervalos de revisão e exportação para o Anki
+│   │   ├── licao-de-casa.md         # como montar a lição
+│   │   ├── rotina.md                # estudo fora da aula e ferramentas
+│   │   ├── objetivos.md             # entrevista, trabalho, provas, fluência, do zero
+│   │   └── modelo-progresso.md      # formato do arquivo de progresso
+│   └── templates/
+│       ├── aula.md                  # registro de cada aula
+│       ├── briefing.md              # texto da aula por voz
+│       └── licao.html               # lição de casa interativa
+└── <atalho>/SKILL.md                # um atalho por pasta: aula, salvar, anki... (/ingles:aula)
+scripts/
+└── empacotar.ps1                    # gera dist/ingles.zip, para testar o plugin no app antes de publicar
+```
+
+## Projetos relacionados
+
+- **[Mentor de Carreira para Devs](https://github.com/jg-abreu/mentor-carreira-dev):** se você usa os dois e seu objetivo é entrevista em tecnologia, o professor pode usar seu banco de histórias do mentor para simular entrevistas em inglês (ele pergunta antes).
+
+## Inspiração e referências
+
+- [MyEnglishTeacher](https://github.com/Szeckir/MyEnglishTeacher), de Thomaz (Algoritmo & Café): a ideia da aula em blocos, da triagem de correções e do vai-e-volta para a aula por voz.
+- [Guia: como aprender idiomas do jeito que os poliglotas aprendem](https://guiaidiomas.luanderson.dev.br/), de Luanderson: o ciclo de estudo, a rotina e as técnicas de poliglotas.
+- Lyster, R. e Saito, K. (2010). *Oral feedback in classroom SLA: A meta-analysis.* Studies in Second Language Acquisition.
+- Ammar, A. e Spada, N. (2006). *One size fits all? Recasts, prompts, and L2 learning.* Studies in Second Language Acquisition.
+- Nation, P. (2007). *The four strands.* Innovation in Language Learning and Teaching.
+- Swain, M. (1985). *Communicative competence: Some roles of comprehensible input and comprehensible output in its development.*
+
+## Contribuindo
+
+- **Issues** (erros, explicações confusas, ideias) são sempre bem-vindas.
+- **Pull requests** são aceitos para correções, novos objetivos em `references/objetivos.md` e itens para a lista de erros típicos. Mudanças no jeito do professor e nos atalhos começam por uma issue.
+
+Os detalhes estão em [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Aviso
+
+Este professor ajuda a praticar e acompanha sua evolução, mas não substitui conversar com pessoas de verdade. Ele não ouve o seu áudio (recebe só a transcrição), então não avalia pronúncia com precisão. Notas e níveis são estimativas, não certificados. Ferramentas e preços citados podem mudar.
+
+## Licença
+
+[MIT](LICENSE)

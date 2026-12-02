@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [1.0.3] - 2026-12-01
+
+### Corrigido
+- A linha com o nome da conversa só aparece quando o atalho abre a conversa. Um atalho usado no meio de uma conversa que já começou não repete a linha.
+
 ## [1.0.2] - 2026-12-01
 
 ### Corrigido
@@ -30,6 +35,7 @@ Primeira versão lançada.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
 
-[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.2...HEAD
+[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.3
 [1.0.2]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.2
 [1.0.1]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.1

@@ -74,6 +74,13 @@ O progresso fica em arquivos para que cada conversa continue de onde a anterior 
 
 Se não for possível ler ou escrever arquivos no ambiente atual (por exemplo, numa conversa comum sem acesso à pasta), dê a aula normalmente e, no fim, entregue o relatório da aula no formato de `references/voz.md` ("Relatório da aula") para a pessoa guardar ou salvar depois com `/ingles:salvar` numa conversa que tenha acesso à pasta.
 
+## Nome da conversa
+
+Cada conversa do curso tem um nome no formato **`<Tipo> - (DD/MM/AAAA)`** com a data de hoje, para que a lista de conversas vire o histórico do curso: `Aula - (01/12/2026)`, `Nivelamento - (...)`, `Shadowing - (...)`. Quando a conversa começa por um atalho, o tipo vem dele. É o mesmo padrão do plugin `mentor`, para quem usa os dois.
+
+- Se você tiver uma ferramenta para renomear a conversa, renomeie logo no começo, sem comentar.
+- Se não tiver, comece a primeira resposta com a linha `**<Tipo> - (DD/MM/AAAA)**`: o app costuma usar o começo da conversa para dar o título. Se mesmo assim o título ficar diferente, diga uma vez, em uma linha, que dá para renomear a conversa para esse nome.
+
 ## Fluxo 1: primeira conversa (nivelamento)
 
 Siga `references/nivelamento.md`. Em resumo:

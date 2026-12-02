@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [1.0.2] - 2026-12-01
+
+### Corrigido
+- Os atalhos agora seguem as regras gerais que eles pulavam: a primeira resposta começa com o nome da conversa (`<Tipo> - (DD/MM/AAAA)`) e a conversa sempre ganha uma linha no histórico do progresso.
+
 ## [1.0.1] - 2026-12-01
 
 Primeira versão lançada.
@@ -25,5 +30,6 @@ Primeira versão lançada.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
 
-[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.1...HEAD
+[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.2
 [1.0.1]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.1

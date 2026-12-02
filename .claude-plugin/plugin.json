@@ -1,6 +1,6 @@
 {
   "name": "ingles",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Professor particular de inglês para brasileiros: nivelamento, aulas por texto ou voz, correção que faz você pensar, revisão espaçada, lição de casa, Anki e rotina de estudo.",
   "author": { "name": "João Abreu" },
   "homepage": "https://github.com/jg-abreu/professor-ingles",

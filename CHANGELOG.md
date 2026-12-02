@@ -4,6 +4,10 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [1.0.1] - 2026-12-01
+
+Primeira versão lançada.
+
 ### Adicionado
 - Professor de inglês com nivelamento pela fala, aulas em seis blocos (texto ou voz) e estilos acolhedor, equilibrado e exigente.
 - Política de correção por nível: triagem do que corrigir, sinal antes da resposta, padrões com regra e exemplos, level-ups.
@@ -20,3 +24,6 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 - Objetivos: entrevista em tecnologia, trabalho e reuniões, provas, fluência e começar do zero.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
+
+[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.1

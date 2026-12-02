@@ -4,6 +4,13 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [1.1.0] - 2026-12-02
+
+### Adicionado
+- `/ingles:agenda`: lê a agenda da pessoa (TickTick, Todoist, Google Calendar ou o app conectado), sugere onde encaixar as tarefas do progresso sem lotar dias cheios e cria os itens depois da aprovação.
+- Modo automático: autorizado uma vez, a agenda é sincronizada no fim de cada conversa, sempre lendo a semana antes. Os itens do plugin ganham etiqueta própria e ficam registrados no progresso para não duplicar.
+- Seção opcional "Agenda" no progresso (sem mudança de formato).
+
 ## [1.0.4] - 2026-12-01
 
 ### Alterado
@@ -40,7 +47,8 @@ Primeira versão lançada.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
 
-[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.0.4...HEAD
+[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.1.0
 [1.0.4]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.4
 [1.0.3]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.3
 [1.0.2]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.2

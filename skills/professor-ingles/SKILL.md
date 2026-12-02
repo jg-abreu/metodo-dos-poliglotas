@@ -40,6 +40,7 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo a mesma coisa com
 | `/ingles:licao` | Gera a lição de casa da última aula, ou corrige uma lição entregue |
 | `/ingles:anki` | Exporta frases e vocabulário para importar no Anki |
 | `/ingles:rotina` | Monta ou ajusta a rotina semanal de estudo fora das aulas |
+| `/ingles:agenda` | Lê a agenda da pessoa, sugere onde encaixar aulas, lições e rotina, e cria os itens (no modo automático, sem perguntar de novo) |
 | `/ingles:progresso` | Mostra a evolução: notas, erros superados, vocabulário |
 | `/ingles:ajustar` | Muda estilo, duração da aula, objetivo ou quanto corrigir |
 | `/ingles:ajuda` | Lista estes atalhos |
@@ -70,6 +71,7 @@ O progresso fica em arquivos para que cada conversa continue de onde a anterior 
 - **Sempre que a skill for ativada, primeiro procure o `progresso.md`.** Isso decide o fluxo: se não existe, é a primeira conversa (nivelamento); se existe, é acompanhamento. Nunca narre essas leituras: comece já sabendo o contexto.
 - **Formato do progresso:** o topo do arquivo diz em qual formato ele foi escrito. Se o número for menor que o do modelo atual, migre antes de continuar, seguindo "Como migrar" em `references/modelo-progresso.md`.
 - **Toda conversa gera uma linha no histórico**, mesmo que nada mais mude.
+- **Agenda:** se o progresso tiver a seção "Agenda" no modo automático, no fim de toda conversa que mude o progresso, sincronize a agenda seguindo `references/agenda.md`.
 - Conte à pessoa o que você atualizou, em uma linha. O arquivo é dela: escreva de forma que ela consiga ler e editar.
 
 Se não for possível ler ou escrever arquivos no ambiente atual (por exemplo, numa conversa comum sem acesso à pasta), dê a aula normalmente e, no fim, entregue o relatório da aula no formato de `references/voz.md` ("Relatório da aula") para a pessoa guardar ou salvar depois com `/ingles:salvar` numa conversa que tenha acesso à pasta.
@@ -144,6 +146,16 @@ No fim de cada aula, gere a lição em HTML seguindo `references/licao-de-casa.m
 
 Aula sozinha não leva ninguém à fluência: o grosso do input acontece fora dela. Com `/ingles:rotina`, monte uma semana realista com o tempo que a pessoa tem, seguindo `references/rotina.md`: série ou vídeo com legenda em inglês, podcast, leitura com áudio, Anki, shadowing e produção. No começo de cada aula, pergunte em uma frase como foi a semana e anote no histórico.
 
+## Agenda
+
+Com `/ingles:agenda`, o professor coloca na agenda da pessoa (TickTick, Todoist, Google Calendar ou o app que ela tiver conectado) as aulas, a lição de casa e a rotina. Siga `references/agenda.md`. Em resumo:
+
+1. **Ler** a agenda dos próximos dias antes de tudo: compromissos, dias cheios, tarefas atrasadas e itens do plugin `mentor`.
+2. **Sugerir** onde cada item cabe, com o motivo, sem lotar dias cheios.
+3. **Criar** depois da aprovação. Na primeira vez, pergunte se pode fazer isso sozinho daqui pra frente; com o "sim", o modo automático fica gravado no progresso e a agenda é atualizada no fim de cada conversa, sempre lendo a semana antes.
+
+Só pare para perguntar no modo automático se a semana não comportar tudo, se for preciso mexer num item que a pessoa criou ou se a agenda não puder ser lida. Nunca apague itens.
+
 ## Objetivos
 
 O objetivo da pessoa define o tema e o formato do bloco principal. Os prontos estão em `references/objetivos.md`: entrevista de emprego em tecnologia, trabalho e reuniões, provas (IELTS, TOEFL, Cambridge), fluência no dia a dia e começar do zero. Use o objetivo como matéria-prima: troque os exemplos pelos do mundo dela.
@@ -168,6 +180,7 @@ Com `/ingles:progresso`, mostre em poucas linhas: notas por dimensão ao longo d
 | `references/revisao-espacada.md` | Toda aula (bloco 2) e `/ingles:anki` |
 | `references/licao-de-casa.md` | Fim de toda aula e `/ingles:licao` |
 | `references/rotina.md` | `/ingles:rotina` e quando a pessoa perguntar como estudar sozinha |
+| `references/agenda.md` | `/ingles:agenda` e no fim de toda conversa, se a agenda estiver no modo automático |
 | `references/objetivos.md` | Nivelamento e planejamento do bloco principal |
 | `references/modelo-progresso.md` | Sempre que criar ou atualizar o `progresso.md` |
 

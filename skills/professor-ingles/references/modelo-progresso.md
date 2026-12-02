@@ -70,6 +70,17 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 - **Atividade de fluência:** <4/3/2, resposta rápida, recontar, shadowing>
 - **Lição de casa a revisar:** <arquivo ou "nenhuma">
 
+## Agenda
+_(Opcional: só existe depois do primeiro `/ingles:agenda`. Veja `agenda.md`.)_
+- **App:** <TickTick, Todoist, Google Calendar…> · **Lista ou calendário:** <nome>
+- **Modo:** automático | manual — _autorizado em AAAA-MM-DD_
+- **Preferências:** <dias e horários das aulas, horários a evitar, período lido (padrão 7 dias)>
+
+### Itens na agenda
+| Item | Data | ID no app | Situação |
+|---|---|---|---|
+| — | — | — | — |
+
 ## Histórico
 - AAAA-MM-DD — <nivelamento | aula N (texto/voz) | registro | rotina | ajuste> — <uma linha: o que aconteceu e o que ficou combinado>
 ```

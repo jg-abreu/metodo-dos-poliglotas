@@ -1,6 +1,6 @@
 # Professor de Inglês
 
-Uma skill para agentes de IA (Claude Code, Cursor, Codex e outros) que funciona como um **professor particular de inglês** para quem fala português do Brasil, do zero ao avançado.
+Um plugin para o Claude (app e Claude Code) que funciona como um **professor particular de inglês** para quem fala português do Brasil, do zero ao avançado.
 
 Não é um chat solto que corrige frases. É um curso que lembra de você:
 

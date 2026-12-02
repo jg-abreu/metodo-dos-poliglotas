@@ -1,6 +1,6 @@
 ---
 name: progresso
-description: Atalho do Professor de Inglês (plugin ingles) — mostra a evolução até aqui. Use quando o usuário digitar /ingles:progresso.
+description: Atalho do Professor de Inglês (plugin ingles) — mostra a evolução até aqui: notas, erros superados e vocabulário. Use quando o usuário digitar /ingles:progresso.
 disable-model-invocation: true
 ---
 

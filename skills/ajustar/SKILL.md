@@ -1,6 +1,6 @@
 ---
 name: ajustar
-description: Atalho do Professor de Inglês (plugin ingles) — muda estilo do professor, duração da aula, objetivo ou quanto corrigir. Use quando o usuário digitar /ingles:ajustar.
+description: Atalho do Professor de Inglês (plugin ingles) — muda o estilo do professor, a duração da aula, o objetivo ou quanto corrigir. Use quando o usuário digitar /ingles:ajustar.
 disable-model-invocation: true
 ---
 

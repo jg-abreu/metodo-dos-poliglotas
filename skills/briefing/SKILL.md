@@ -1,6 +1,6 @@
 ---
 name: briefing
-description: Atalho do Professor de Inglês (plugin ingles) — gera um texto para ter a aula por voz numa conversa sem acesso aos arquivos do curso (no celular, por exemplo). Use quando o usuário digitar /ingles:briefing.
+description: Atalho do Professor de Inglês (plugin ingles) — gera um texto para ter a aula por voz numa conversa sem acesso à pasta do curso (no celular, por exemplo). Use quando o usuário digitar /ingles:briefing.
 disable-model-invocation: true
 ---
 

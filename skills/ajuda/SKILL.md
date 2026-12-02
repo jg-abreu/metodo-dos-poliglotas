@@ -1,6 +1,6 @@
 ---
 name: ajuda
-description: Atalho do Professor de Inglês (plugin ingles) — lista todos os atalhos. Use quando o usuário digitar /ingles:ajuda.
+description: Atalho do Professor de Inglês (plugin ingles) — lista todos os atalhos do professor. Use quando o usuário digitar /ingles:ajuda.
 disable-model-invocation: true
 ---
 

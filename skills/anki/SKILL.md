@@ -1,6 +1,6 @@
 ---
 name: anki
-description: Atalho do Professor de Inglês (plugin ingles) — exporta frases e vocabulário para o Anki. Use quando o usuário digitar /ingles:anki.
+description: Atalho do Professor de Inglês (plugin ingles) — exporta frases e vocabulário para importar no Anki. Use quando o usuário digitar /ingles:anki.
 disable-model-invocation: true
 ---
 

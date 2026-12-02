@@ -1,6 +1,6 @@
 ---
 name: salvar
-description: Atalho do Professor de Inglês (plugin ingles) — salva a aula ou a sessão de shadowing que aconteceu nesta conversa (por voz ou texto), ou uma aula a partir de um relatório colado. Use quando o usuário digitar /ingles:salvar.
+description: Atalho do Professor de Inglês (plugin ingles) — salva no progresso a aula ou a sessão de shadowing desta conversa (por texto ou voz), ou uma aula a partir de um relatório colado. Use quando o usuário digitar /ingles:salvar.
 disable-model-invocation: true
 ---
 

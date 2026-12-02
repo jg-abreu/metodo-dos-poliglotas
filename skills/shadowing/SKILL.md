@@ -1,6 +1,6 @@
 ---
 name: shadowing
-description: Atalho do Professor de Inglês (plugin ingles) — prepara uma sessão de shadowing (repetir trechos em voz alta logo depois do professor) para fazer no modo de voz. Use quando o usuário digitar /ingles:shadowing.
+description: Atalho do Professor de Inglês (plugin ingles) — prepara uma sessão de shadowing (repetir trechos em voz alta logo depois do professor) para fazer por voz. Use quando o usuário digitar /ingles:shadowing.
 disable-model-invocation: true
 ---
 

@@ -36,11 +36,24 @@ Plugins instalados no app também aparecem no Claude Code da mesma conta. Os nom
 /plugin install ingles@professor-ingles
 ```
 
-O progresso fica em `~/.professor-ingles/`.
+A pasta do curso fica em `~/.professor-ingles/`, a não ser que você abra o Claude Code numa pasta que já tenha um `progresso.md`.
+
+### Onde ficam seus arquivos
+
+O professor procura o progresso primeiro na pasta da conversa e depois em `~/.professor-ingles/`. Se a conversa só tiver acesso à pasta dela, ele pergunta antes de criar o curso ali. Ele nunca espalha arquivos do curso dentro de um projeto de código.
+
+```
+<pasta do curso>/
+├── progresso.md      ← perfil, erros recorrentes, vocabulário, notas, próxima aula
+├── aulas/            ← o registro de cada aula: Aula1.md, Aula2.md...
+├── licoes/           ← lições de casa em HTML
+├── briefing.md       ← o último texto gerado para aula por voz no celular
+└── anki/             ← frases exportadas para o Anki
+```
 
 ### Atualizar
 
-O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md). Se o formato do seu progresso mudar, o professor atualiza o arquivo na próxima conversa sem apagar nada.
+O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/professor-ingles/releases). Se o formato do seu progresso mudar, o professor atualiza o arquivo na próxima conversa sem apagar nada.
 
 ## Como usar
 
@@ -84,6 +97,23 @@ Falar é o que mais treina a fluência. No app do Claude, numa conversa dentro d
 **No celular**, onde a conversa não tem acesso à pasta do curso: `/ingles:briefing` gera um texto com seu perfil e o plano da aula. Cole numa conversa nova, ligue a voz e, no fim, peça *"give me the lesson report"*. Depois, numa conversa dentro da pasta, digite `/ingles:salvar` e cole o relatório.
 
 Se você está começando do zero (A0 a A2), o professor recomenda as três primeiras aulas por texto: dá para reler e ir no seu ritmo.
+
+## Usar com um Projeto do Claude
+
+Um Projeto do Claude deixa todas as aulas num lugar só. Crie um projeto (por exemplo, "Curso de inglês"), ligue a pasta do curso em **Context > Add > Link local folder** e cole isto nas instruções do projeto:
+
+```
+Toda conversa neste projeto é uma aula do meu curso de inglês.
+Use o plugin "ingles" (skill professor-ingles) desde a primeira mensagem.
+Leia e salve o progresso (progresso.md) na pasta do curso desta conversa,
+seguindo as regras do professor para escolher a pasta.
+Use uma conversa nova para cada aula ou sessão de shadowing.
+Fora da aula, responda em português do Brasil.
+```
+
+Cada conversa ganha um nome com a data, como `Aula - (01/12/2026)`, e a lista do projeto vira o histórico das suas aulas.
+
+**Não coloque o progresso nos arquivos do projeto.** Ali o Claude só lê, não atualiza: o professor leria o progresso, mas não conseguiria salvar a aula. O progresso fica na pasta do curso.
 
 ## O método
 

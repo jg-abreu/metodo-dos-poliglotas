@@ -9,7 +9,8 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 - Política de correção por nível: triagem do que corrigir, sinal antes da resposta, padrões com regra e exemplos, level-ups.
 - Lista de erros típicos de falantes de português.
 - Aula por voz na mesma conversa do app do Claude: preparar por texto (`/ingles:aula`), falar por voz e salvar por texto (`/ingles:salvar`). Para o celular, briefing e relatório.
-- Cada aula fica numa conversa chamada `Aula - (DD/MM/AAAA)`.
+- Cada conversa ganha um nome com o tipo e a data (`Aula - (DD/MM/AAAA)`, `Shadowing - (...)`), no mesmo padrão do plugin `mentor`.
+- README com "Onde ficam seus arquivos" e "Usar com um Projeto do Claude", na mesma estrutura do mentor.
 - `/ingles:shadowing`: sessão de shadowing por voz com trechos feitos do vocabulário e dos erros da pessoa.
 - Pasta do curso escolhida pela conversa: uma pasta ligada à conversa no app do Claude ou `~/.professor-ingles/`.
 - Plugin `ingles` com marketplace próprio, instalável pelo app do Claude e pelo Claude Code. `scripts/empacotar.ps1` gera o `.zip` do plugin para testes.

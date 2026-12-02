@@ -1,7 +1,7 @@
 {
   "name": "ingles",
-  "version": "1.1.0",
-  "description": "Professor particular de inglês para brasileiros, do zero ao avançado: nivelamento, aulas por texto ou voz, correção, revisão espaçada, lição de casa, Anki e progresso salvo entre conversas.",
+  "version": "1.2.0",
+  "description": "Professor particular de inglês para brasileiros, do zero ao avançado: nivelamento, aulas por texto ou voz, correção, revisão espaçada estilo Anki na conversa, lição de casa e progresso salvo entre conversas.",
   "author": {
     "name": "João Abreu"
   },

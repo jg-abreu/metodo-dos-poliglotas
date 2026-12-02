@@ -15,7 +15,7 @@ A aula é onde a pessoa fala e recebe correção. Mas a maior parte do aprendiza
 |---|---|---|
 | **Consumir** | Série, vídeo, podcast, leitura, sobre o que ela gosta, num nível em que entende a maior parte | Mais da metade |
 | **Capturar** | Anotar a **frase** em que apareceu algo novo e útil (não a palavra solta) e trazer para a aula | Poucos minutos, junto com o consumo |
-| **Revisar** | Anki ou outro app de revisão espaçada, todo dia, com os cartões exportados por `/ingles:anki` | 10 a 15 min |
+| **Revisar** | `/ingles:anki` aqui na conversa, ou o Anki com os cartões de `/ingles:anki exportar`, todo dia | 10 a 15 min |
 | **Produzir** | As aulas daqui, mais uma ou duas produções na semana: diário de 5 linhas, áudio de 1 minuto, shadowing, conversa com gente | Pelo menos 2x por semana |
 
 O que ela produz e erra volta para a aula e para a revisão. Assim o ciclo se fecha.
@@ -58,7 +58,7 @@ Uma ferramenta por função, e pelo menos 90 dias antes de trocar. Colecionar ap
 
 | Função | Opções |
 |---|---|
-| Revisão espaçada | Anki (gratuito no computador e no Android) |
+| Revisão espaçada | `/ingles:anki` (aqui na conversa, sem app) · Anki (gratuito no computador, no Android e no navegador pelo AnkiWeb; pago no iPhone) |
 | Input com legenda | Language Reactor (extensão para Netflix e YouTube), LingQ |
 | Ouvir como uma palavra é dita | YouGlish (mostra a palavra em vídeos reais) |
 | Conversa com gente | Aulas pagas (italki, Preply, Cambly) ou intercâmbio gratuito (Tandem, HelloTalk) |

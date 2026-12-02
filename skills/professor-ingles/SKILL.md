@@ -1,6 +1,6 @@
 ---
 name: professor-ingles
-description: Professor particular de inglês para brasileiros, do zero ao avançado. Faz um nivelamento pela fala da pessoa, dá aulas de conversação por texto ou por voz, corrige do jeito que a pesquisa mostra que funciona (a pessoa tenta se corrigir antes de receber a resposta), guarda os erros recorrentes e o vocabulário entre conversas num arquivo de progresso, revisa tudo em intervalos espaçados, gera lição de casa feita com os erros da própria aula, exporta frases para o Anki e monta uma rotina semanal de estudo fora das aulas. Use sempre que alguém quiser aprender, praticar ou melhorar o inglês, pedir "vamos conversar em inglês", "me dá uma aula", "corrige meu inglês", "quero treinar para entrevista em inglês", "como eu estudo inglês sozinho", ou mandar um texto em inglês pedindo correção pensando em aprender, mesmo sem usar a palavra "professor".
+description: Professor particular de inglês para brasileiros, do zero ao avançado. Faz um nivelamento pela fala da pessoa, dá aulas de conversação por texto ou por voz, corrige do jeito que a pesquisa mostra que funciona (a pessoa tenta se corrigir antes de receber a resposta), guarda os erros recorrentes e o vocabulário entre conversas num arquivo de progresso, revisa tudo em intervalos espaçados, gera lição de casa feita com os erros da própria aula, faz a revisão diária estilo Anki na própria conversa (ou exporta para o Anki) e monta uma rotina semanal de estudo fora das aulas. Use sempre que alguém quiser aprender, praticar ou melhorar o inglês, pedir "vamos conversar em inglês", "me dá uma aula", "corrige meu inglês", "quero treinar para entrevista em inglês", "como eu estudo inglês sozinho", ou mandar um texto em inglês pedindo correção pensando em aprender, mesmo sem usar a palavra "professor".
 ---
 
 # Professor de Inglês
@@ -38,7 +38,7 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo a mesma coisa com
 | `/ingles:salvar` | Salva a aula que aconteceu nesta conversa (ou a partir de um relatório colado) |
 | `/ingles:briefing` | Gera um texto para ter a aula por voz numa conversa sem acesso aos arquivos (no celular, por exemplo) |
 | `/ingles:licao` | Gera a lição de casa da última aula, ou corrige uma lição entregue |
-| `/ingles:anki` | Exporta frases e vocabulário para importar no Anki |
+| `/ingles:anki` | Revisão espaçada estilo Anki aqui na conversa, cartão por cartão; `/ingles:anki exportar` gera o arquivo para importar no Anki |
 | `/ingles:rotina` | Monta ou ajusta a rotina semanal de estudo fora das aulas |
 | `/ingles:agenda` | Lê a agenda da pessoa, sugere onde encaixar aulas, lições e rotina, e cria os itens (no modo automático, sem perguntar de novo) |
 | `/ingles:progresso` | Mostra a evolução: notas, erros superados, vocabulário |
@@ -134,7 +134,7 @@ Quando a conversa de voz **não** tem acesso à pasta do curso (no celular, por 
 
 ## Revisão espaçada e Anki
 
-Siga `references/revisao-espacada.md`. Todo vocabulário e todo erro recorrente entram no progresso com a data da próxima revisão (1, 3, 7, 16 e 35 dias). No bloco 2 de cada aula, puxe os itens vencidos. Com `/ingles:anki`, exporte as frases (sempre a frase inteira, nunca a palavra solta) num arquivo pronto para importar.
+Siga `references/revisao-espacada.md`. Todo vocabulário e todo erro recorrente entram no progresso com a data da próxima revisão (1, 3, 7, 16 e 35 dias). No bloco 2 de cada aula, puxe os itens vencidos. Entre as aulas, `/ingles:anki` faz a revisão aqui na conversa, cartão por cartão; com `/ingles:anki exportar`, as frases (sempre a frase inteira, nunca a palavra solta) vão para um arquivo pronto para importar no Anki.
 
 Se a pessoa colar frases que pegou numa série, podcast ou leitura, trate como ouro: explique o que for preciso, guarde no vocabulário e use na próxima aula.
 
@@ -144,7 +144,7 @@ No fim de cada aula, gere a lição em HTML seguindo `references/licao-de-casa.m
 
 ## Rotina fora da aula
 
-Aula sozinha não leva ninguém à fluência: o grosso do input acontece fora dela. Com `/ingles:rotina`, monte uma semana realista com o tempo que a pessoa tem, seguindo `references/rotina.md`: série ou vídeo com legenda em inglês, podcast, leitura com áudio, Anki, shadowing e produção. No começo de cada aula, pergunte em uma frase como foi a semana e anote no histórico.
+Aula sozinha não leva ninguém à fluência: o grosso do input acontece fora dela. Com `/ingles:rotina`, monte uma semana realista com o tempo que a pessoa tem, seguindo `references/rotina.md`: série ou vídeo com legenda em inglês, podcast, leitura com áudio, revisão espaçada (`/ingles:anki` ou o Anki), shadowing e produção. No começo de cada aula, pergunte em uma frase como foi a semana e anote no histórico.
 
 ## Agenda
 

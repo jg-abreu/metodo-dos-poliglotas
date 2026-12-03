@@ -181,7 +181,7 @@ Ofereça no fim do nivelamento e do `/ingles:rotina`, e recomende em uma linha n
 
 O objetivo da pessoa define as cenas do roleplay e parte do conteúdo recomendado. Os prontos estão em `references/objetivos.md`: entrevista de emprego em tecnologia, trabalho e reuniões, provas (IELTS, TOEFL, Cambridge), fluência no dia a dia e começar do zero. Use o objetivo como matéria-prima: troque os exemplos pelos do mundo dela.
 
-A pessoa pode ter **dois objetivos principais com o mesmo peso** (o caso mais comum: entrevista em tecnologia e fluência no dia a dia). Aí as práticas **alternam** entre os dois, o banco de temas tem temas dos dois, e o `/ingles:assistir` recomenda conteúdo para os dois. Se ela pedir para mudar ou somar um objetivo, atualize o perfil e o banco de temas (`/ingles:ajustar`).
+A pessoa pode ter **dois objetivos principais com o mesmo peso** (por exemplo, trabalho e reuniões e uma prova; ou entrevista e fluência no dia a dia). Aí as práticas **alternam** entre os dois, o banco de temas tem temas dos dois, e o `/ingles:assistir` recomenda conteúdo para os dois. Se ela pedir para mudar ou somar um objetivo, atualize o perfil e o banco de temas (`/ingles:ajustar`).
 
 ### Ponte com o Mentor de Carreira
 

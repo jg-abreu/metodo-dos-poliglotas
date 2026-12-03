@@ -61,7 +61,7 @@ Grave no `progresso.md` uns 8 a 12 temas e marque os já usados. Com prazo curto
 - **Troca de opiniões:** um assunto leve com dois lados (série melhor que filme? trabalho remoto? IA vai roubar empregos?). Você toma o lado oposto para ela defender o dela.
 - **Contar e reagir:** ela conta uma história (o fim de semana, um perrengue, algo engraçado); você reage, pergunta detalhes e conta uma sua parecida.
 - **Situação real** com um pequeno imprevisto (restaurante, hotel, aeroporto, médico, loja, pedir informação, papo de bar com um gringo).
-- **Comentar o que viu:** algo do cardápio dela, como se vocês dois tivessem assistido.
+- **Comentar o que viu:** algo da lista de conteúdos dela, como se vocês dois tivessem assistido.
 
 **Temas:** saem dos interesses dela: séries, esporte, viagem, comida, música, família, planos, notícias leves, tecnologia no dia a dia, polêmicas do dia a dia.
 

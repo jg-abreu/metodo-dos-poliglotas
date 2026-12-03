@@ -54,7 +54,7 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 ### Já usa sem ajuda
 - <termo> (desde a Aula N)
 
-## Cardápio
+## Conteúdos
 _O conteúdo de exposição dela. Veja `exposicao.md`._
 
 ### Assistindo agora
@@ -126,7 +126,9 @@ _(Opcional: só existe depois que o professor oferece o balanço do mês. Veja `
 | Formato | Versão do projeto | O que mudou |
 |---|---|---|
 | 1 | 1.0.0 | Primeira versão |
-| 2 | 2.0.0 | Exposição no centro: seções "Exposição" e "Cardápio"; na Rotina, "Revisão com cartões" (opcional, padrão "não"). "Estilo do professor" vira "Estilo" e "Duração da aula" vira "Duração da prática". Na Rotina também entram "Lição de casa" (opcional, padrão "não") e "Sessão focada", e o Cardápio tem a coluna "Modo" (focado ou difuso). Na migração, se a rotina tinha Anki, pergunte uma vez se ela quer continuar com os cartões; se havia lições feitas, pergunte uma vez se ela quer continuar com a lição de casa. Sem resposta, a lição fica "não": ela liga quando quiser com `/ingles:ajustar` |
+| 2 | 2.0.0 | Exposição no centro: seções "Exposição" e "Conteúdos"; na Rotina, "Revisão com cartões" (opcional, padrão "não"). "Estilo do professor" vira "Estilo" e "Duração da aula" vira "Duração da prática". Na Rotina também entram "Lição de casa" (opcional, padrão "não") e "Sessão focada", e a seção "Conteúdos" tem a coluna "Modo" (focado ou difuso). Na migração, se a rotina tinha Anki, pergunte uma vez se ela quer continuar com os cartões; se havia lições feitas, pergunte uma vez se ela quer continuar com a lição de casa. Sem resposta, a lição fica "não": ela liga quando quiser com `/ingles:ajustar` |
+
+Se o progresso tiver a seção "Cardápio" (o nome que ela teve na 2.0 e na 2.1), renomeie para "Conteúdos" sem perguntar e sem mudar o formato.
 
 ## Como migrar
 

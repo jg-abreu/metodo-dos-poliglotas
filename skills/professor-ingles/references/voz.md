@@ -98,7 +98,7 @@ Valem para o professor em qualquer aula falada:
 
 Uma sessão curta (10 a 15 minutos) só de shadowing, fora da aula. Funciona como a aula por voz: preparar por texto, fazer por voz, salvar por texto.
 
-**Preparar (por texto).** Leia o progresso. **De preferência, use o conteúdo real que ela está assistindo:** se ela colou um trecho ou a transcrição, ou se a ferramenta der acesso à transcrição de algo do cardápio, tire dali de 5 a 8 trechos e diga de onde são ("The Office, T2E3, a cena da reunião"). Sem material real, escreva os trechos:
+**Preparar (por texto).** Leia o progresso. **De preferência, use o conteúdo real que ela está assistindo:** se ela colou um trecho ou a transcrição, ou se a ferramenta der acesso à transcrição de algo da lista de conteúdos, tire dali de 5 a 8 trechos e diga de onde são ("The Office, T2E3, a cena da reunião"). Sem material real, escreva os trechos:
 
 - cada trecho com 1 a 3 frases (de 5 a 20 segundos falado), no nível dela ou um pouco acima;
 - feitos com o vocabulário em revisão, os padrões dos erros recorrentes (na forma certa) e o tema do objetivo dela;

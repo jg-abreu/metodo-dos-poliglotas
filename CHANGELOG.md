@@ -4,6 +4,15 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.1.1] - 2026-12-03
+
+### Alterado
+- O "cardápio" agora se chama **lista de conteúdos** (seção "Conteúdos" no progresso). Um progresso com a seção antiga é renomeado sozinho.
+
+### Corrigido
+- `/ingles:assistir`: o link de cada recomendação agora é o do próprio conteúdo (o canal, o site oficial, a página do podcast ou da série), não o de uma matéria, repositório ou página de terceiros sobre ele. Sem o endereço oficial, a recomendação vai só pelo nome.
+- A skill principal dá exemplos neutros de dois objetivos, sem sugerir um par como padrão.
+
 ## [2.1.0] - 2026-12-03
 
 ### Adicionado

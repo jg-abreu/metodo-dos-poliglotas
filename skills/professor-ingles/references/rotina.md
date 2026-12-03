@@ -52,14 +52,14 @@ Ajuste à vida dela; é um exemplo, não uma receita.
 
 | Dia | O quê |
 |---|---|
-Todo dia: **20 minutos de sessão focada** (o conteúdo focado do cardápio), **exposição difusa** no trajeto e nas tarefas, e um **roleplay sozinha** de 5 minutos quando der.
+Todo dia: **20 minutos de sessão focada** (o conteúdo focado da lista de conteúdos), **exposição difusa** no trajeto e nas tarefas, e um **roleplay sozinha** de 5 minutos quando der.
 
 | Dia | Além disso |
 |---|---|
 | Seg | Sessão focada num episódio de série, capturando 3 a 5 frases |
 | Ter | Roleplay aqui (texto ou voz) |
 | Qua | Sessão focada num vídeo do trabalho ou do objetivo dela |
-| Qui | Shadowing de um trecho de 30 segundos do cardápio |
+| Qui | Shadowing de um trecho de 30 segundos da lista de conteúdos |
 | Sex | Roleplay aqui |
 | Sáb | Diário de 5 linhas ou áudio de 1 minuto sobre a semana · filme ou vídeo longo, solto |
 | Dom | Só o que der vontade: um episódio, um vídeo, ou descanso |

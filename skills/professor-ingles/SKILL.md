@@ -44,10 +44,10 @@ A pessoa pode pedir uma ação direta com um atalho ou dizendo a mesma coisa com
 | Atalho | O que faz |
 |---|---|
 | `/ingles:nivelamento` | Faz (ou refaz) o nivelamento e cria o perfil |
-| `/ingles:assistir` | Recomenda séries, vídeos, canais, podcasts e leituras pelo nível e pelos interesses; monta o cardápio e soma as horas de exposição |
+| `/ingles:assistir` | Recomenda séries, vídeos, canais, podcasts e leituras pelo nível e pelos interesses; monta a lista de conteúdos e soma as horas de exposição |
 | `/ingles:frases` | Explica e guarda as frases que a pessoa pegou no conteúdo, ou corrige uma frase que ela tentou montar sozinha (o feedback de erro do roleplay mental) |
 | `/ingles:roleplay` | Prática de fala numa situação de verdade, por texto ou voz; com "completa", a sessão inteira em seis blocos |
-| `/ingles:shadowing` | Prepara uma sessão de shadowing, de preferência com um trecho do cardápio |
+| `/ingles:shadowing` | Prepara uma sessão de shadowing, de preferência com um trecho da lista de conteúdos |
 | `/ingles:salvar` | Salva o roleplay ou o shadowing desta conversa (ou a partir de um relatório colado) |
 | `/ingles:briefing` | Gera um texto para praticar por voz numa conversa sem acesso aos arquivos (no celular, por exemplo) |
 | `/ingles:licao` | Lição de casa opcional: faz a da última prática aqui no chat, um item por vez, e corrige (ou gera uma avulsa) |

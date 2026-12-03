@@ -98,7 +98,7 @@ O plugin procura o progresso primeiro na pasta da conversa e depois em `~/.profe
 
 ```
 <pasta do curso>/
-├── progresso.md      ← perfil, horas de exposição, cardápio, erros, frases, notas
+├── progresso.md      ← perfil, horas de exposição, lista de conteúdos, erros, frases, notas
 ├── aulas/            ← o registro de cada prática: Aula1.md, Aula2.md...
 ├── licoes/           ← lições de casa (feitas no chat)
 ├── briefing.md       ← o último texto gerado para a prática por voz no celular
@@ -128,7 +128,7 @@ Digite `/ingles` para ver todos na lista de comandos.
 | Parte do método | Atalho | O que faz |
 |---|---|---|
 | Começo | `/ingles:nivelamento` | Faz ou refaz o nivelamento e o perfil |
-| **Exposição** | `/ingles:assistir` | Recomenda séries, vídeos, canais, podcasts e leituras; monta o seu cardápio e soma as horas |
+| **Exposição** | `/ingles:assistir` | Recomenda séries, vídeos, canais, podcasts e leituras; monta a sua lista de conteúdos e soma as horas |
 | Captura | `/ingles:frases` | Explica e guarda as frases que você pegou no conteúdo, ou corrige uma frase que você tentou montar sozinho |
 | Prática | `/ingles:roleplay` | Fala numa situação de verdade, por texto ou voz; `/ingles:roleplay completa` faz a sessão inteira em seis blocos |
 | | `/ingles:shadowing` | Prepara uma sessão de shadowing para fazer por voz |
@@ -226,7 +226,7 @@ skills/
 │   │   ├── voz.md                   # prática por voz, shadowing, briefing e relatório
 │   │   ├── revisao-espacada.md      # intervalos de revisão e exportação para o Anki
 │   │   ├── metodos.md               # a base: pesquisa e técnicas dos poliglotas
-│   │   ├── exposicao.md             # o que assistir, o cardápio, as frases e as horas
+│   │   ├── exposicao.md             # o que assistir, a lista de conteúdos, as frases e as horas
 │   │   ├── licao-de-casa.md         # como montar a lição e fazer no chat
 │   │   ├── tarefas-agendadas.md     # balanço do mês agendado
 │   │   ├── rotina.md                # a rotina semanal, a exposição e as ferramentas
@@ -275,7 +275,7 @@ Os detalhes estão em [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Aviso
 
-Este plugin ajuda a praticar e acompanha sua evolução, mas não substitui conversar com pessoas de verdade. Ele não ouve o seu áudio (recebe só a transcrição), então não avalia pronúncia com precisão. Notas e níveis são estimativas, não certificados. Ferramentas, preços e catálogos de séries e canais citados podem mudar, e ele não assiste os vídeos que recomenda: a sua opinião é que ajusta o cardápio.
+Este plugin ajuda a praticar e acompanha sua evolução, mas não substitui conversar com pessoas de verdade. Ele não ouve o seu áudio (recebe só a transcrição), então não avalia pronúncia com precisão. Notas e níveis são estimativas, não certificados. Ferramentas, preços e catálogos de séries e canais citados podem mudar, e ele não assiste os vídeos que recomenda: a sua opinião é que ajusta a lista de conteúdos.
 
 ## Licença
 

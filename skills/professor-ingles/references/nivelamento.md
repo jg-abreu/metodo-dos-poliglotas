@@ -49,9 +49,10 @@ Diga o nível estimado e o motivo em duas frases, com um exemplo do que ela diss
 2. Crie `<pasta do curso>/progresso.md` seguindo `modelo-progresso.md`, com:
    - o perfil e a configuração;
    - a lista inicial de interferência, só com os itens de `interferencia-ptbr.md` que já apareceram no diagnóstico;
-   - a Aula 1 planejada: tema tirado da vida dela, alvo de língua tirado do erro mais claro do diagnóstico.
-3. Diga em três linhas: que está pronto, qual o tema da Aula 1 e os atalhos principais (`/ingles:aula`, `/ingles:briefing` se for por voz, `/ingles:rotina`).
-4. Ofereça começar a aula agora ou montar a rotina primeiro.
+   - a Aula 1 planejada: tema tirado da vida dela, alvo de língua tirado do erro mais claro do diagnóstico;
+   - na Rotina, "Revisão com cartões: não" e "Lição de casa: não", que são os padrões. Ela muda isso quando quiser, com `/ingles:rotina` ou `/ingles:ajustar`.
+3. Diga em três linhas: que está pronto, qual a cena da primeira prática e os atalhos principais (`/ingles:assistir`, `/ingles:roleplay`, `/ingles:rotina`).
+4. Ofereça começar pelo conteúdo (as primeiras recomendações de `/ingles:assistir`), por um roleplay agora ou pela rotina. A exposição é o que mais rende: se ela não souber por onde começar, comece pelas recomendações.
 
 ## A primeira aula é diagnóstica
 

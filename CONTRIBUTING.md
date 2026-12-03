@@ -1,6 +1,6 @@
 # Como contribuir
 
-Obrigado pelo interesse em melhorar o Professor de Inglês! Este é um projeto pessoal mantido por uma pessoa, então as contribuições seguem algumas regras para o professor continuar coerente.
+Obrigado pelo interesse em melhorar o Método dos Poliglotas! Este é um projeto pessoal mantido por uma pessoa, então as contribuições seguem algumas regras para o método continuar coerente.
 
 ## Issues: sempre bem-vindas
 

@@ -1,7 +1,7 @@
 {
   "name": "ingles",
-  "version": "1.3.0",
-  "description": "Professor particular de inglês para brasileiros, do zero ao avançado: nivelamento, aulas por texto ou voz, correção, revisão espaçada estilo Anki na conversa, lição de casa e progresso salvo entre conversas.",
+  "version": "2.0.0",
+  "description": "Método dos Poliglotas: inglês para brasileiros do jeito que os poliglotas aprendem, do zero ao avançado. Recomenda séries, vídeos e podcasts no seu nível, soma as horas de exposição, guarda as frases que você pega, faz roleplay e shadowing por texto ou voz, corrige, gera lição de casa e salva o progresso entre conversas. Anki opcional.",
   "author": {
     "name": "João Abreu"
   },
@@ -13,6 +13,7 @@
     "english",
     "idiomas",
     "aprender-ingles",
-    "professor"
+    "poliglotas",
+    "imersao"
   ]
 }

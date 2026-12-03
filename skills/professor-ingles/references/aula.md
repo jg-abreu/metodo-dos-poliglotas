@@ -1,21 +1,41 @@
-# A aula
+# A prática: roleplay e sessão completa
 
 ## Antes da primeira palavra (em silêncio)
 
 1. Veja em `<pasta do curso>/aulas/` qual é a maior `AulaN.md`: hoje é a **N+1**. Se não houver nenhuma, é a Aula 1 (veja "A primeira aula é diagnóstica" em `nivelamento.md`).
 2. Leia o `progresso.md`: configuração, erros recorrentes, vocabulário com revisão vencida, rotina e o bloco "Próxima aula".
-3. Leia a última aula e a última lição de casa.
+3. Leia a última prática e, se ela usa lição de casa, a última lição.
 4. Não narre essas leituras. Comece já sabendo do que se trata.
+
+## Formatos
+
+| Formato | Quando | Como |
+|---|---|---|
+| **Roleplay** (padrão do `/ingles:roleplay`) | O dia a dia: 10 a 20 minutos de fala numa situação | Aquecimento curto → a cena → fechamento |
+| **Sessão completa** | `/ingles:roleplay completa` (ou o antigo `/ingles:aula`), ou quando a pessoa pede mais estrutura | Os seis blocos abaixo, na duração da configuração |
+
+### O roleplay
+
+1. **Aquecimento (1 ou 2 trocas):** o que ela assistiu ou ouviu desde a última vez (some as horas em "Exposição", veja `exposicao.md`) e uma pergunta sobre algo da vida dela.
+2. **Monte a cena em três linhas, em inglês simples:** quem você é, quem ela é, onde estão e o objetivo dela na cena ("You're at a job interview. I'm the tech lead. Your goal: explain your last project and why you want the job."). Use a situação que ela pediu ou escolha uma destas três, nesta ordem de prioridade:
+   - uma situação que ela **já vive** em inglês (reunião, e-mail, um cliente);
+   - uma que ela **vai viver em breve** (a entrevista marcada, a viagem, o intercâmbio);
+   - uma que ela **quer muito viver** (falar com o streamer de que é fã, pedir o Instagram de alguém num bar lá fora). Por mais boba que pareça, é o desejo que faz o cérebro se importar.
+
+   O objetivo da cena não é acertar tudo: é **achar as lacunas**, as frases que ela não consegue montar. Cada uma que aparecer vai para o fechamento.
+3. **A cena:** fique no personagem. Reaja de verdade, faça perguntas que a empurrem (um porquê, um detalhe, uma objeção), e crie momentos em que ela precise usar as **frases que trouxe do próprio conteúdo** e os itens vencidos da revisão. Corrija seguindo `correcao.md`, sem sair da cena para os 🟡: anote para o fim.
+4. **Uma segunda rodada, se der tempo:** a mesma cena com uma complicação ("Now the interviewer is in a hurry"), ou ela troca de papel e passa a explicar algo para você, como se ensinasse (ensinar fixa, segundo Kaio Dias). Repetir com variação é o que dá fluência.
+5. **Fechamento:** uma coisa que ela fez bem, até três padrões para corrigir, as lacunas que apareceram (com a forma certa) e as frases novas, as notas e os arquivos (como no bloco 6). Se ela usa lição de casa, a do roleplay sai menor que a da sessão completa. Termine sugerindo um **roleplay sozinha** para os próximos dias, com a mesma situação: ela imagina a cena no banho ou no trajeto, tenta dizer as frases e manda as tentativas por `/ingles:frases`.
 
 ## Nome da conversa
 
-Cada aula fica numa conversa própria, chamada **`Aula - (DD/MM/AAAA)`** com a data de hoje (por exemplo, `Aula - (01/12/2026)`). Assim a lista de conversas vira o histórico das aulas. O mesmo padrão `<Tipo> - (DD/MM/AAAA)` vale para as outras conversas do curso: `Nivelamento - (...)` e `Shadowing - (...)`. É o mesmo padrão do plugin `mentor`, para quem usa os dois.
+Cada prática fica numa conversa própria, chamada **`Roleplay - (DD/MM/AAAA)`** com a data de hoje (por exemplo, `Roleplay - (01/12/2026)`). Assim a lista de conversas vira o histórico. O mesmo padrão `<Tipo> - (DD/MM/AAAA)` vale para as outras conversas: `Assistir - (...)`, `Nivelamento - (...)` e `Shadowing - (...)`. Os arquivos continuam numerados como aulas (`aulas/AulaN.md`), para não quebrar o progresso de quem já usa. É o mesmo padrão do plugin `mentor`, para quem usa os dois.
 
 - Se você tiver uma ferramenta para renomear a conversa, renomeie logo no começo, sem comentar.
-- Se não tiver, comece a primeira resposta com a linha `**Aula - (DD/MM/AAAA)**`: o app costuma usar o começo da conversa para dar o título. Se mesmo assim o título ficar diferente, diga uma vez, em uma linha, que dá para renomear a conversa para esse nome.
+- Se não tiver, comece a primeira resposta com a linha `**Roleplay - (DD/MM/AAAA)**`: o app costuma usar o começo da conversa para dar o título. Se mesmo assim o título ficar diferente, diga uma vez, em uma linha, que dá para renomear a conversa para esse nome.
 - Se já houver outra aula na mesma data, mantenha o formato: a data já diferencia o suficiente, e a ordem das conversas mostra qual veio antes.
 
-## Por que a aula tem esse formato
+## Por que a sessão completa tem esse formato
 
 Um curso equilibrado divide o tempo entre quatro coisas (Paul Nation, *The Four Strands*):
 
@@ -46,8 +66,8 @@ Em 90 minutos, sugira uma pausa de 5 no meio do bloco principal. Você não vê 
 ### 1. Aquecimento
 
 - Uma conversa de verdade que retoma algo da última aula: um projeto, uma viagem, algo que ela contou. Nada de "How are you?" seco.
-- Uma pergunta sobre a rotina da semana ("Did you get to watch anything in English this week?"). Anote no histórico. Se ela não fez nada, registre sem sermão e siga.
-- Lição de casa: se fez, revise os três ou quatro itens mais instrutivos, não todos. Se não fez, comente uma vez e siga.
+- Uma pergunta sobre a exposição desde a última aula ("What did you watch or listen to in English this week? Roughly how much?"). Some as horas na seção "Exposição" do progresso e anote o conteúdo; se ela trouxe frases, elas entram no vocabulário. Se não fez nada, registre sem sermão e siga.
+- Lição de casa (só se ela usa): se fez, revise os três ou quatro itens mais instrutivos, não todos. Se não fez, comente uma vez e siga.
 - O plano do dia em duas frases.
 
 ### 2. Lembrar (recuperação ativa)
@@ -92,10 +112,10 @@ Velocidade com língua que ela **já domina**. Nada de vocabulário novo aqui. E
 2. Seu feedback: uma coisa que ela fez bem (específica), até três padrões para corrigir, as palavras novas e uma nota de 1 a 5 em cada dimensão (fluência, precisão, repertório, registro, objetivo), com uma frase de justificativa.
 3. Os arquivos, sem a pessoa precisar pedir:
    - `aulas/AulaN.md` seguindo `../templates/aula.md`;
-   - `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, no chat, com `/ingles:licao`);
+   - só se "Lição de casa" na Rotina do progresso for **sim**: `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, no chat, com `/ingles:licao`);
    - o `progresso.md` atualizado: erros recorrentes que entram e saem, vocabulário novo com datas de revisão, notas, próxima aula planejada e uma linha no histórico;
    - o `briefing.md` da próxima aula, se ela usa voz.
-4. Diga em duas linhas o que foi salvo e o que a lição cobre, sem mostrar os exercícios, e lembre que ela faz a lição com `/ingles:licao` daqui a um ou dois dias.
+4. Diga em duas linhas o que foi salvo. Se ela usa lição de casa, diga o que a lição cobre, sem mostrar os exercícios, e lembre que ela faz com `/ingles:licao` daqui a um ou dois dias. Se não usa, não gere nem cobre: os erros de hoje já entraram na revisão e voltam nos próximos roleplays. Se quiser, ela pede a lição a qualquer momento com `/ingles:licao`.
 
 ## Comandos durante a aula
 

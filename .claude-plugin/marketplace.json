@@ -1,6 +1,6 @@
 {
   "name": "professor-ingles",
-  "description": "Professor particular de inglês para brasileiros, para o app do Claude e o Claude Code.",
+  "description": "Método dos Poliglotas: inglês para brasileiros com exposição, roleplay e shadowing, para o app do Claude e o Claude Code.",
   "owner": {
     "name": "João Abreu"
   },
@@ -8,7 +8,7 @@
     {
       "name": "ingles",
       "source": "./",
-      "description": "Professor particular de inglês para brasileiros, com aulas por texto ou voz e progresso salvo entre conversas."
+      "description": "Método dos Poliglotas: recomenda o que assistir, soma as horas de exposição, faz roleplay e shadowing por texto ou voz e salva o progresso entre conversas."
     }
   ]
 }

@@ -33,13 +33,13 @@ Cada execução começa do zero, sem lembrar desta conversa. Por isso o texto da
 
 Roda sem a pessoa. Faça só isto, nesta ordem, e não invente nada que não esteja no progresso:
 
-1. **Resumo do mês** que acabou, na seção "Resumos mensais" do progresso: aulas feitas (texto e voz), lições entregues, notas por dimensão no começo e no fim do mês, erros que foram para "Superados", vocabulário novo e o que passou para "Já usa sem ajuda", e quantos dias houve revisão. Use só o histórico, as notas e as tabelas. Onde faltar dado, escreva "não informado" em vez de estimar.
+1. **Resumo do mês** que acabou, na seção "Resumos mensais" do progresso: **horas de exposição no mês e no total** (seção "Exposição"), aulas feitas (texto e voz), lições entregues, notas por dimensão no começo e no fim do mês, erros que foram para "Superados", vocabulário novo e o que passou para "Já usa sem ajuda", e, se ela usa cartões, quantos dias houve revisão. Use só o histórico, as notas e as tabelas. Onde faltar dado, escreva "não informado" em vez de estimar.
 2. **Revisão atrasada:** conte os itens de vocabulário e de erros com "Próxima revisão" vencida há mais de 7 dias. Não mude as datas: a revisão é feita com a pessoa.
 3. **Rotina:** compare o que a seção "Rotina" prevê com o que o histórico mostra no mês (aulas, revisões, shadowing). Diga em uma frase se o ritmo bateu.
 4. **Histórico:** acrescente a linha `AAAA-MM-DD — balanço do mês — resumo de <mês>; <n> aulas; <n> itens de revisão atrasados` e atualize "Última atualização".
 5. **Agenda:** se a seção "Agenda" estiver no modo automático, sincronize seguindo `agenda.md`, sem perguntar. Se precisar perguntar algo (semana cheia, item criado pela pessoa), não mexa e anote no resumo.
 
-Termine com um resumo curto, que é o que a pessoa vai ler na notificação: os números do mês comparados com o mês anterior, um avanço concreto ("você parou de dizer 'I have 25 years'"), o que ficou atrasado e um convite para um `/ingles:anki` se houver revisão atrasada, ou para um `/ingles:rotina` se o ritmo não bateu.
+Termine com um resumo curto, que é o que a pessoa vai ler na notificação: os números do mês comparados com o mês anterior, um avanço concreto ("você parou de dizer 'I have 25 years'"), o que ficou atrasado as horas de exposição e um convite para um `/ingles:rotina` se a exposição ou o ritmo não bateram (ou para um `/ingles:anki`, se ela usa cartões e há revisão atrasada).
 
 Se o progresso não existir na pasta, ou não der para gravar nele, não crie nada: diga isso no resumo, em uma linha.
 

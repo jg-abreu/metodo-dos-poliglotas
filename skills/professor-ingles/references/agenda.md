@@ -14,11 +14,11 @@ Com o app de tarefas ou de calendário que a pessoa tiver conectado ao Claude: T
 | Item | Quando | Duração |
 |---|---|---|
 | Próxima aula | Nos dias e horários que a pessoa combinou (pergunte na primeira vez) | A duração da aula da configuração |
-| Lição de casa | 1 ou 2 dias depois da aula, antes da aula seguinte | O tempo da lição (`licao-de-casa.md`) |
-| Rotina fora da aula | Como está na seção "Rotina" do progresso: Anki, série, podcast, shadowing, diário | O tempo de cada atividade |
+| Lição de casa (só se ela usa) | 1 ou 2 dias depois da prática, antes da seguinte | O tempo da lição (`licao-de-casa.md`) |
+| Rotina fora da aula | Como está na seção "Rotina" do progresso: série, podcast, leitura, shadowing, diário (e cartões, só se ela escolheu) | O tempo de cada atividade |
 | Revisão de vocabulário vencido, quando acumular | Num dia livre antes da próxima aula | 10 a 15 min |
 
-Itens de rotina que se repetem (Anki todo dia, por exemplo) entram como **tarefa recorrente** se o app permitir; senão, crie só os da semana.
+Itens de rotina que se repetem (o podcast de todo dia, por exemplo) entram como **tarefa recorrente** se o app permitir; senão, crie só os da semana.
 
 ## O fluxo
 
@@ -59,7 +59,7 @@ Regras para escolher:
 Para reconhecer depois o que foi criado pelo plugin:
 
 - use a etiqueta ou tag `ingles` se o app tiver etiquetas; senão, termine o título com ` · inglês`;
-- títulos curtos e claros: `Aula de inglês`, `Lição de casa — Aula 3`, `Anki (10 min)`, `Shadowing (10 min)`;
+- títulos curtos e claros: `Aula de inglês`, `Lição de casa — Aula 3`, `Inglês: ouvir/ler (30 min)`, `Shadowing (10 min)`;
 - registre cada item criado na tabela "Itens na agenda" do progresso, com o identificador que o app devolver.
 
 O plugin `mentor` usa a etiqueta `mentor`. Os dois leem os itens um do outro para não se sobrepor, mas cada um só edita os próprios.

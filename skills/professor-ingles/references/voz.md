@@ -9,7 +9,7 @@ Serve para o app do Claude numa conversa ligada à pasta do curso: a mesma conve
 ```
  TEXTO                        VOZ                          TEXTO
 ┌──────────────────────┐    ┌────────────────────────┐    ┌──────────────────────┐
-│ /ingles:aula         │ →  │ a pessoa liga a voz    │ →  │ /ingles:salvar       │
+│ /ingles:roleplay     │ →  │ a pessoa liga a voz    │ →  │ /ingles:salvar       │
 │ você lê o progresso  │    │ a aula acontece        │    │ você lê a conversa   │
 │ e escreve o plano    │    │ seguindo o plano       │    │ e gera os arquivos   │
 └──────────────────────┘    └────────────────────────┘    └──────────────────────┘
@@ -17,7 +17,7 @@ Serve para o app do Claude numa conversa ligada à pasta do curso: a mesma conve
 
 ### 1. Preparar (por texto)
 
-Leia o progresso, a última aula e a última lição, como em qualquer aula. Depois responda **por escrito**, curto, com:
+Leia o progresso, a última prática e, se ela usa, a última lição, como em qualquer prática. Depois responda **por escrito**, curto, com:
 
 - o plano da aula numa lista enxuta: blocos e tempos, os 2 ou 3 erros recorrentes a atacar, as palavras com revisão vencida, o tema e o alvo do dia, a atividade de fluência;
 - uma linha dizendo: "Pode ligar o modo de voz. Para encerrar, diga *end lesson*; depois saia da voz e digite `/ingles:salvar`."
@@ -98,7 +98,7 @@ Valem para o professor em qualquer aula falada:
 
 Uma sessão curta (10 a 15 minutos) só de shadowing, fora da aula. Funciona como a aula por voz: preparar por texto, fazer por voz, salvar por texto.
 
-**Preparar (por texto).** Leia o progresso e escreva de 5 a 8 trechos para repetir:
+**Preparar (por texto).** Leia o progresso. **De preferência, use o conteúdo real que ela está assistindo:** se ela colou um trecho ou a transcrição, ou se a ferramenta der acesso à transcrição de algo do cardápio, tire dali de 5 a 8 trechos e diga de onde são ("The Office, T2E3, a cena da reunião"). Sem material real, escreva os trechos:
 
 - cada trecho com 1 a 3 frases (de 5 a 20 segundos falado), no nível dela ou um pouco acima;
 - feitos com o vocabulário em revisão, os padrões dos erros recorrentes (na forma certa) e o tema do objetivo dela;
@@ -170,7 +170,7 @@ A aula pode estar em dois lugares:
 Em qualquer caso você **arquiva**, não dá a aula de novo:
 
 1. Monte `aulas/AulaN.md` seguindo `../templates/aula.md`. Se só tiver um relatório, sem a conversa, marque `registro: parcial`.
-2. Gere `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, com `/ingles:licao`).
+2. Só se "Lição de casa" na Rotina do progresso for **sim**: gere `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, com `/ingles:licao`).
 3. Atualize o `progresso.md`: erros recorrentes, vocabulário com novas datas de revisão (itens marcados "não" voltam para 1 dia), notas, próxima aula e histórico.
 4. Se o nível falado for diferente do perfil, registre os dois (escrito e falado) e use o falado para calibrar as próximas aulas por voz.
 5. Gere o `briefing.md` da próxima aula.

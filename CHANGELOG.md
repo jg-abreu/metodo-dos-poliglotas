@@ -4,6 +4,27 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.0.0] - 2026-12-03
+
+### Alterado
+- O plugin agora se chama **Método dos Poliglotas** no texto e nas descrições. Os atalhos continuam `/ingles:...`, e a skill continua `professor-ingles`, então nada muda na instalação.
+- O foco deixou de ser a aula: a exposição (horas de inglês que a pessoa entende, sobre o que ela gosta) é o centro da rotina e a medida principal do progresso.
+- `/ingles:aula` virou `/ingles:roleplay`: por padrão, uma prática curta de 10 a 20 minutos numa situação de verdade, usando as frases capturadas e os itens de revisão. `/ingles:roleplay completa` faz a sessão inteira em seis blocos, como a aula de antes.
+- O Anki e a lição de casa ficaram opcionais: a revisão espaçada já acontece no roleplay. O plugin pergunta uma vez se a pessoa quer cartões e lição (o padrão das duas é não), e `/ingles:ajustar` liga e desliga. Com a lição desligada, a prática não gera lição, a agenda não a inclui e ninguém cobra; `/ingles:licao` ainda gera uma avulsa quando a pessoa pede.
+- Rotina, balanço do mês, `/ingles:progresso` e nivelamento passam a falar de horas de exposição e do cardápio. O "nunca zero" agora é 5 minutos de inglês, de qualquer tipo.
+- Progresso no formato 2: novas seções "Exposição" e "Cardápio" (com a coluna "Modo": focado ou difuso) e os campos "Estilo", "Duração da prática", "Revisão com cartões", "Lição de casa" e "Sessão focada". O progresso antigo é migrado na primeira conversa, perguntando antes sobre o Anki.
+
+### Adicionado
+- `/ingles:assistir`: recomenda séries, canais, vídeos, podcasts e leituras pelo nível e pelos interesses, com link (buscado na web, nunca inventado) e o jeito de assistir; monta o cardápio e soma as horas.
+- `/ingles:frases`: explica e guarda as frases que a pessoa pegou no conteúdo, com a origem, e pede uma frase nova dela com cada uma.
+- `references/metodos.md`: a base do método, com o que a pesquisa mostra (Krashen, Nation, Swain, Schmidt, Long, Lewis, Pimsleur, Lyster e Saito) e as técnicas dos poliglotas (Kaufmann, Lampariello, Arguelles, Machová, Olly Richards, Benny Lewis, Wyner, comunidades de imersão), incluindo onde eles discordam.
+- `references/exposicao.md`: o cardápio, as regras para recomendar conteúdo, a captura de frases e a soma das horas.
+- O shadowing prefere trechos do que a pessoa está assistindo.
+- As ideias do canal Beyond With John, de John Koeller (método Autodidata Fluente), tiradas das transcrições dos vídeos: a exposição em dois modos, uma sessão focada de uns 20 minutos e exposição difusa no resto do dia (com base em Barbara Oakley); o conteúdo escolhido pelo nível, pelo gosto e pelo trabalho; responder em voz alta ao que os personagens perguntam; o roleplay em situações que a pessoa já vive, vai viver ou quer muito viver, para achar as lacunas; o roleplay sozinha na rotina; e o feedback de erro em cada frase (com base em Stanislas Dehaene).
+- Na base do método (`metodos.md`), as ideias de outros canais brasileiros de referência, também tiradas das transcrições: Mairo Vergara (frases por dia com a frase inteira, ouvir gente falando todo dia, dicionário monolíngue a partir do intermediário, fluência leva anos), Lívia Lobo (falar desde o primeiro dia, o básico dos tempos verbais cedo, imagens em vez de tradução), Gabriel Poliglota (alternar intensidade, recurso e nível), Kaio Dias (praticar sozinho, ensinar o que aprendeu) e *Bem fácil, na real* (falar sozinho, conversar com IA por voz, fazer tudo junto). Novos pontos de discordância: gramática, tradução e prazo.
+- `/ingles:frases` também corrige uma frase que a pessoa tentou montar sozinha: diz se está certa, por que não, como um nativo diria e dá alternativas. Guarda só as frases que servem para ela agora.
+- Para quem está começando, `/ingles:assistir` pode escrever uma história curta em inglês básico sobre os interesses ou o trabalho da pessoa.
+
 ## [1.3.0] - 2026-12-02
 
 ### Adicionado

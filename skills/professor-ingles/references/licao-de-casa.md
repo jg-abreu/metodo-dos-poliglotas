@@ -2,14 +2,16 @@
 
 A lição existe para a pessoa voltar ao que errou e aprendeu **naquela aula**, alguns dias depois, tentando lembrar sozinha. Por isso ela é feita sob medida, nunca com exercícios genéricos.
 
+**A lição é opcional.** A revisão já acontece no roleplay, então a lição é para quem gosta de exercícios. O campo "Lição de casa" na Rotina do progresso diz se ela usa (`sim`) ou não (`não`, o padrão). Pergunte uma vez, no nivelamento ou no `/ingles:rotina`. Se for `não`, não gere a lição no fim da prática, não coloque na agenda e não cobre. Ela ainda pode pedir uma lição avulsa com `/ingles:licao` quando quiser.
+
 ## Onde ela fica e onde é feita
 
 A lição é feita **aqui no chat**, como um formulário, e não num arquivo para abrir no navegador.
 
-- **No fim da aula**, monte a lição e salve em `<pasta do curso>/licoes/AulaN-licao.md`, com três partes:
+- **No fim da aula, se ela usa lição**, monte a lição e salve em `<pasta do curso>/licoes/AulaN-licao.md`, com três partes:
   - um cabeçalho: `Aula N · gerada em AAAA-MM-DD · situação: pendente` (depois vira `feita em AAAA-MM-DD · <acertos>/<itens>`);
   - **Exercícios:** os itens numerados, com a instrução de cada tipo;
-  - **Gabarito (para o professor):** a resposta certa de cada item e as variações aceitas, no fim do arquivo, depois de uma linha que avisa para não olhar antes de fazer.
+  - **Gabarito (para a correção):** a resposta certa de cada item e as variações aceitas, no fim do arquivo, depois de uma linha que avisa para não olhar antes de fazer.
 - **Não mostre os exercícios no fim da aula.** A lição só funciona se a pessoa tentar lembrar sozinha, um ou dois dias depois. Diga em uma linha que ela está pronta e que é só digitar `/ingles:licao` quando for fazer.
 
 ## Como fazer no chat (`/ingles:licao`)
@@ -68,7 +70,7 @@ Ajuste ao número de aulas por semana: com aulas seguidas, lição menor.
 
 ## Revisão na próxima aula
 
-Se a lição foi feita, revise no aquecimento os três ou quatro itens mais instrutivos, não todos. Se ficou pendente, lembre uma vez e ofereça fazer depois da aula com `/ingles:licao`.
+Se ela usa lição e a lição foi feita, revise no aquecimento os três ou quatro itens mais instrutivos, não todos. Se ficou pendente, lembre uma vez e ofereça fazer depois da aula com `/ingles:licao`.
 
 ## `/ingles:licao`
 

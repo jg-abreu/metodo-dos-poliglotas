@@ -1,6 +1,6 @@
 ---
 name: briefing
-description: Atalho do Professor de Inglês (plugin ingles) — gera um texto para ter a aula por voz numa conversa sem acesso à pasta do curso (no celular, por exemplo). Use quando o usuário digitar /ingles:briefing.
+description: Atalho do Método dos Poliglotas (plugin ingles) — gera um texto para praticar por voz numa conversa sem acesso à pasta do curso (no celular, por exemplo). Use quando o usuário digitar /ingles:briefing.
 disable-model-invocation: true
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Este é um atalho da skill **professor-ingles**.
 
-1. Leia o arquivo `${CLAUDE_PLUGIN_ROOT}/skills/professor-ingles/SKILL.md` (se esse caminho não funcionar, use `../professor-ingles/SKILL.md`, na pasta vizinha a esta, ou procure a skill `professor-ingles` entre as skills instaladas) e siga as instruções dele, incluindo ler o `progresso.md` da pessoa e respeitar o estilo de professor gravado lá. Os arquivos citados nele (`references/`, `templates/`) ficam na pasta dessa skill.
+1. Leia o arquivo `${CLAUDE_PLUGIN_ROOT}/skills/professor-ingles/SKILL.md` (se esse caminho não funcionar, use `../professor-ingles/SKILL.md`, na pasta vizinha a esta, ou procure a skill `professor-ingles` entre as skills instaladas) e siga as instruções dele, incluindo ler o `progresso.md` da pessoa e respeitar o estilo gravado lá. Os arquivos citados nele (`references/`, `templates/`) ficam na pasta dessa skill.
 2. Se esta for a primeira mensagem da conversa, comece a sua resposta com a linha `**Briefing - (DD/MM/AAAA)**`, com a data de hoje (veja "Nome da conversa" na skill principal); se a conversa já tinha começado antes, não repita essa linha. Depois, em vez de começar pelo fluxo padrão, vá direto para esta ação: Gere o briefing da próxima aula por voz seguindo `references/voz.md` e `templates/briefing.md`. Salve em `briefing.md`, mostre o texto num bloco de código para copiar e lembre os três passos do vai-e-volta.
 3. Se esta ação precisar do progresso e ele ainda não existir, explique isso em uma linha e ofereça fazer o nivelamento primeiro.
 4. Ao terminar, registre esta conversa com uma linha no histórico do progresso (`progresso.md`), como manda a skill principal, mesmo que nada mais mude. Se a agenda estiver no modo automático (seção "Agenda"), sincronize a agenda seguindo `references/agenda.md`.

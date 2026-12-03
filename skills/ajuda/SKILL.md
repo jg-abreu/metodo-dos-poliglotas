@@ -1,6 +1,6 @@
 ---
 name: ajuda
-description: Atalho do Professor de Inglês (plugin ingles) — lista todos os atalhos do professor. Use quando o usuário digitar /ingles:ajuda.
+description: Atalho do Método dos Poliglotas (plugin ingles) — lista todos os atalhos. Use quando o usuário digitar /ingles:ajuda.
 disable-model-invocation: true
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Este é um atalho da skill **professor-ingles**.
 
-1. Leia o arquivo `${CLAUDE_PLUGIN_ROOT}/skills/professor-ingles/SKILL.md` (se esse caminho não funcionar, use `../professor-ingles/SKILL.md`, na pasta vizinha a esta, ou procure a skill `professor-ingles` entre as skills instaladas) e siga as instruções dele, incluindo ler o `progresso.md` da pessoa e respeitar o estilo de professor gravado lá. Os arquivos citados nele (`references/`, `templates/`) ficam na pasta dessa skill.
+1. Leia o arquivo `${CLAUDE_PLUGIN_ROOT}/skills/professor-ingles/SKILL.md` (se esse caminho não funcionar, use `../professor-ingles/SKILL.md`, na pasta vizinha a esta, ou procure a skill `professor-ingles` entre as skills instaladas) e siga as instruções dele, incluindo ler o `progresso.md` da pessoa e respeitar o estilo gravado lá. Os arquivos citados nele (`references/`, `templates/`) ficam na pasta dessa skill.
 2. Em vez de começar pelo fluxo padrão, vá direto para esta ação: Liste todos os atalhos (seção "Atalhos") com uma linha sobre cada um. Não faça mais nada.
 
 Se a skill `professor-ingles` não for encontrada, avise a pessoa que o plugin `ingles` parece incompleto e que vale reinstalar.

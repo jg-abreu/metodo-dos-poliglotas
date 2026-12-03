@@ -7,7 +7,7 @@ Seções que ainda não fazem sentido podem ficar com "—" até serem usadas. N
 ```markdown
 # Inglês — <nome ou apelido, se a pessoa quiser>
 
-_Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso: 1_
+_Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso: 2_
 
 ## Perfil
 - **Objetivo:** <principal> (secundários: <...>)
@@ -18,8 +18,8 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 - **O que trava:** <itens>
 
 ## Configuração
-- **Duração da aula:** 25 | 50 | 90 min
-- **Estilo do professor:** acolhedor | equilibrado | exigente
+- **Duração da prática:** 25 | 50 | 90 min (o roleplay curto usa 10 a 20)
+- **Estilo:** acolhedor | equilibrado | exigente
 - **Português na aula:** nenhum | só quando eu pedir | livre quando eu travar
 - **Formato:** texto | voz | os dois
 - **Tempo por dia fora das aulas:** <minutos>
@@ -54,6 +54,20 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 ### Já usa sem ajuda
 - <termo> (desde a Aula N)
 
+## Cardápio
+_O conteúdo de exposição dela. Veja `exposicao.md`._
+
+### Assistindo agora
+| Conteúdo | Formato | Modo | Onde | Como assistir | Desde |
+|---|---|---|---|---|---|
+| — | série / canal / podcast / leitura | focado / difuso | <Netflix, YouTube, Spotify…> | <legenda em inglês, velocidade> | AAAA-MM-DD |
+
+### Para depois
+- <conteúdo> — <por que combina>
+
+### Já vistos / largados
+- <conteúdo> — <terminei / fácil / difícil / chato>
+
 ## Banco de temas
 - [ ] <tema adaptado à vida dela>
 - [x] <tema já usado> — Aula N
@@ -61,6 +75,14 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 ## Rotina
 - <dia ou frequência>: <atividade> (<minutos>)
 - **Conteúdo atual:** <série, podcast, livro que ela está usando>
+- **Revisão com cartões:** não | `/ingles:anki` | Anki — _opcional; a revisão da prática acontece de qualquer jeito_
+- **Lição de casa:** não | sim — _opcional; com "sim", cada prática gera uma lição para `/ingles:licao`_
+- **Sessão focada:** <horário> (<minutos>) — _estudo a fundo de um trecho; veja `exposicao.md`_
+
+## Exposição
+_Horas de inglês ouvido e lido fora da aula (estimativa da pessoa, perguntada no aquecimento)._
+- **Total:** <n> h · **Esta semana:** <n> h · **Média recente:** <n> min/dia
+- **Últimas semanas:** <AAAA-MM-DD: n h · AAAA-MM-DD: n h>
 
 ## Próxima aula
 - **Número:** Aula <N>
@@ -68,7 +90,7 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 - **Formato:** <conversa, roleplay, simulação...>
 - **Alvo de língua:** <...>
 - **Atividade de fluência:** <4/3/2, resposta rápida, recontar, shadowing>
-- **Lição de casa a revisar:** <arquivo ou "nenhuma">
+- **Lição de casa a revisar:** <arquivo ou "nenhuma"> _(só se ela usa lição)_
 
 ## Agenda
 _(Opcional: só existe depois do primeiro `/ingles:agenda`. Veja `agenda.md`.)_
@@ -84,7 +106,7 @@ _(Opcional: só existe depois do primeiro `/ingles:agenda`. Veja `agenda.md`.)_
 ## Resumos mensais
 _(Opcional: escrito pelo balanço do mês. Mantenha os 6 mais recentes; os mais antigos podem virar uma linha cada.)_
 ### <Mês/AAAA>
-- **Números:** <aulas (texto/voz)>, <lições>, <dias de revisão> (<comparação com o mês anterior>)
+- **Números:** <horas de exposição no mês (total)>, <aulas (texto/voz)>, <lições>, <dias de revisão com cartões, se usa> (<comparação com o mês anterior>)
 - **Notas:** <F/P/R/Reg/Obj no começo → no fim do mês>
 - **Avanços:** <erros superados, vocabulário que passou a usar sem ajuda>
 - **Atrasado:** <itens de revisão vencidos há mais de 7 dias, ou "nada">
@@ -96,7 +118,7 @@ _(Opcional: só existe depois que o professor oferece o balanço do mês. Veja `
 | Inglês - balanço do mês | dia 1, 9h | AAAA-MM-DD |
 
 ## Histórico
-- AAAA-MM-DD — <nivelamento | aula N (texto/voz) | registro | rotina | ajuste | revisão | balanço do mês | tarefas agendadas> — <uma linha: o que aconteceu e o que ficou combinado>
+- AAAA-MM-DD — <nivelamento | roleplay N (texto/voz) | sessão completa N | assistir | frases | registro | rotina | ajuste | revisão | balanço do mês | tarefas agendadas> — <uma linha: o que aconteceu e o que ficou combinado>
 ```
 
 ## Formatos
@@ -104,6 +126,7 @@ _(Opcional: só existe depois que o professor oferece o balanço do mês. Veja `
 | Formato | Versão do projeto | O que mudou |
 |---|---|---|
 | 1 | 1.0.0 | Primeira versão |
+| 2 | 2.0.0 | Exposição no centro: seções "Exposição" e "Cardápio"; na Rotina, "Revisão com cartões" (opcional, padrão "não"). "Estilo do professor" vira "Estilo" e "Duração da aula" vira "Duração da prática". Na Rotina também entram "Lição de casa" (opcional, padrão "não") e "Sessão focada", e o Cardápio tem a coluna "Modo" (focado ou difuso). Na migração, se a rotina tinha Anki, pergunte uma vez se ela quer continuar com os cartões; se havia lições feitas, pergunte uma vez se ela quer continuar com a lição de casa. Sem resposta, a lição fica "não": ela liga quando quiser com `/ingles:ajustar` |
 
 ## Como migrar
 

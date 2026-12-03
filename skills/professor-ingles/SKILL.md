@@ -62,7 +62,7 @@ O progresso fica em arquivos para que cada conversa continue de onde a anterior 
   <pasta do curso>/
   ├── progresso.md      ← perfil, erros recorrentes, vocabulário, notas, próxima aula, histórico
   ├── aulas/            ← um registro por aula: Aula1.md, Aula2.md...
-  ├── licoes/           ← lições de casa em HTML: Aula1-licao.html...
+  ├── licoes/           ← lições de casa (feitas no chat): Aula1-licao.md...
   ├── briefing.md       ← o último texto gerado para aula por voz
   └── anki/             ← arquivos exportados para o Anki: frases-AAAA-MM-DD.txt
   ```
@@ -140,7 +140,7 @@ Se a pessoa colar frases que pegou numa série, podcast ou leitura, trate como o
 
 ## Lição de casa
 
-No fim de cada aula, gere a lição em HTML seguindo `references/licao-de-casa.md` e o modelo em `templates/licao.html`. Ela é feita com os erros e o vocabulário **daquela aula**, nunca com exercícios genéricos, e inclui uma tradução de ida e volta quando fizer sentido.
+No fim de cada aula, monte a lição seguindo `references/licao-de-casa.md` e salve em `licoes/AulaN-licao.md`. A pessoa faz a lição aqui no chat, como um formulário, com `/ingles:licao`, um ou dois dias depois. Ela é feita com os erros e o vocabulário **daquela aula**, nunca com exercícios genéricos, e inclui uma tradução de ida e volta quando fizer sentido.
 
 ## Rotina fora da aula
 
@@ -155,6 +155,14 @@ Com `/ingles:agenda`, o professor coloca na agenda da pessoa (TickTick, Todoist,
 3. **Criar** depois da aprovação. Na primeira vez, pergunte se pode fazer isso sozinho daqui pra frente; com o "sim", o modo automático fica gravado no progresso e a agenda é atualizada no fim de cada conversa, sempre lendo a semana antes.
 
 Só pare para perguntar no modo automático se a semana não comportar tudo, se for preciso mexer num item que a pessoa criou ou se a agenda não puder ser lida. Nunca apague itens.
+
+## Tarefa agendada: balanço do mês
+
+O que depende só da data não deve depender de a pessoa lembrar. Quando houver uma ferramenta de agendamento que sirva, ofereça o **balanço do mês**, seguindo `references/tarefas-agendadas.md`: no dia 1, ele escreve o resumo do mês no progresso (aulas, notas, erros superados, vocabulário novo, ritmo da rotina) e conta a revisão atrasada, sem precisar da pessoa. A revisão espaçada não vira tarefa agendada: o lembrete diário fica na agenda da pessoa (`/ingles:agenda`), e em dia de aula o bloco 2 já revisa.
+
+Serve a ferramenta que cria uma tarefa que, no horário, abre sozinha uma conversa nova que alcança a pasta do curso neste computador: na aba Code do app, as tarefas agendadas (algo como `create_scheduled_task`); nas conversas e Projetos do app, os gatilhos agendados (algo como `create_trigger`) criados com a opção de rodar no computador da pessoa. Não servem lembretes que voltam para a mesma conversa (`send_later`, `CronCreate`, `/loop`) nem o que roda só na nuvem (`/schedule`, `RemoteTrigger`, gatilho sem a opção do computador). Antes de decidir, procure: essas ferramentas costumam vir entre as que precisam ser carregadas antes do uso (busque por "scheduled task", "schedule" e "trigger"). Sem nenhuma que sirva, não ofereça nem recomende.
+
+Ofereça no fim do nivelamento e do `/ingles:rotina`, e recomende em uma linha no fim do `/ingles:progresso`, quando a tarefa ainda não existe. Crie só com o "sim" e só numa conversa que alcance a pasta do curso. Grave no progresso o que foi criado (seção "Tarefas agendadas"). Se a pessoa recusar, espere 30 dias para recomendar de novo.
 
 ## Objetivos
 
@@ -182,6 +190,7 @@ Com `/ingles:progresso`, mostre em poucas linhas: notas por dimensão ao longo d
 | `references/rotina.md` | `/ingles:rotina` e quando a pessoa perguntar como estudar sozinha |
 | `references/agenda.md` | `/ingles:agenda` e no fim de toda conversa, se a agenda estiver no modo automático |
 | `references/objetivos.md` | Nivelamento e planejamento do bloco principal |
+| `references/tarefas-agendadas.md` | Fim do nivelamento, do `/ingles:rotina` e do `/ingles:progresso`; e quando o balanço do mês roda |
 | `references/modelo-progresso.md` | Sempre que criar ou atualizar o `progresso.md` |
 
 ## Limites

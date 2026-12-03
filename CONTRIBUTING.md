@@ -18,7 +18,6 @@ Antes de abrir, veja se já existe uma issue parecida.
 | Correções de inglês, de português, de informação e de links | ✅ Sim |
 | Novos itens em `references/interferencia-ptbr.md` (com exemplo e de onde vem o erro) | ✅ Sim |
 | Novos objetivos em `references/objetivos.md` (ex.: inglês para saúde, aviação, atendimento), seguindo o formato dos que já existem | ✅ Sim |
-| Melhorias no modelo da lição de casa (`templates/licao.html`) que não mudam o formato dos dados | ✅ Sim |
 | Mudanças no jeito do professor, na política de correção, nos blocos da aula ou nos atalhos (`SKILL.md`, `correcao.md`, `aula.md`, pastas dos atalhos em `skills/`, `.claude-plugin/`) | 💬 Abra uma issue primeiro para conversarmos |
 
 Pull requests fora dessas áreas, ou sem uma issue prévia quando ela é pedida, podem ser fechados sem revisão. Não é nada pessoal: é a forma de manter o projeto organizado.

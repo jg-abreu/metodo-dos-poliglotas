@@ -49,4 +49,4 @@ Fluência {n} · Precisão {n} · Repertório {n} · Registro {n} · Objetivo {n
 ## Próxima aula
 - **Tema:** {...}
 - **Alvo:** {...}
-- **Lição de casa:** `licoes/Aula{N}-licao.html`
+- **Lição de casa:** `licoes/Aula{N}-licao.md` (fazer com `/ingles:licao`)

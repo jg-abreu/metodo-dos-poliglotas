@@ -81,8 +81,22 @@ _(Opcional: só existe depois do primeiro `/ingles:agenda`. Veja `agenda.md`.)_
 |---|---|---|---|
 | — | — | — | — |
 
+## Resumos mensais
+_(Opcional: escrito pelo balanço do mês. Mantenha os 6 mais recentes; os mais antigos podem virar uma linha cada.)_
+### <Mês/AAAA>
+- **Números:** <aulas (texto/voz)>, <lições>, <dias de revisão> (<comparação com o mês anterior>)
+- **Notas:** <F/P/R/Reg/Obj no começo → no fim do mês>
+- **Avanços:** <erros superados, vocabulário que passou a usar sem ajuda>
+- **Atrasado:** <itens de revisão vencidos há mais de 7 dias, ou "nada">
+
+## Tarefas agendadas
+_(Opcional: só existe depois que o professor oferece o balanço do mês. Veja `tarefas-agendadas.md`.)_
+| Tarefa | Quando roda | Criada em |
+|---|---|---|
+| Inglês - balanço do mês | dia 1, 9h | AAAA-MM-DD |
+
 ## Histórico
-- AAAA-MM-DD — <nivelamento | aula N (texto/voz) | registro | rotina | ajuste> — <uma linha: o que aconteceu e o que ficou combinado>
+- AAAA-MM-DD — <nivelamento | aula N (texto/voz) | registro | rotina | ajuste | revisão | balanço do mês | tarefas agendadas> — <uma linha: o que aconteceu e o que ficou combinado>
 ```
 
 ## Formatos

@@ -9,7 +9,7 @@ Não é um chat solto que corrige frases. É um curso que lembra de você:
 - **corrige do jeito que a pesquisa mostra que funciona**: só interrompe o que quebra o sentido, dá primeiro uma chance de você mesmo se corrigir, agrupa os erros por padrão e sempre ensina a regra com exemplos;
 - conhece os **erros típicos de brasileiros** (falsos cognatos, "I have 25 years", "explain me"...) e explica de onde cada um vem;
 - **lembra dos seus erros e do seu vocabulário** e traz de volta em intervalos espaçados (1, 3, 7, 16 e 35 dias), fazendo você lembrar antes de mostrar a resposta;
-- gera uma **lição de casa interativa em HTML** feita com os erros da própria aula, incluindo tradução de ida e volta;
+- monta uma **lição de casa** com os erros da própria aula, incluindo tradução de ida e volta, que você faz no chat, um item por vez num popup (`/ingles:licao`);
 - faz a **revisão diária estilo Anki aqui na conversa**, cartão por cartão, e corrige a frase inteira que você escreve (ou exporta para o Anki, se preferir);
 - monta uma **rotina semanal** de estudo fora das aulas (séries, podcasts, leitura, shadowing) com o tempo que você tem;
 - acompanha sua **evolução em notas**, aula a aula;
@@ -46,7 +46,7 @@ O professor procura o progresso primeiro na pasta da conversa e depois em `~/.pr
 <pasta do curso>/
 ├── progresso.md      ← perfil, erros recorrentes, vocabulário, notas, próxima aula
 ├── aulas/            ← o registro de cada aula: Aula1.md, Aula2.md...
-├── licoes/           ← lições de casa em HTML
+├── licoes/           ← lições de casa (feitas no chat)
 ├── briefing.md       ← o último texto gerado para aula por voz no celular
 └── anki/             ← frases exportadas para o Anki (/ingles:anki exportar)
 ```
@@ -115,6 +115,14 @@ Na primeira vez (`/ingles:agenda`) ele pergunta se pode fazer isso sozinho daqui
 
 **TickTick:** ele ainda não está no diretório de conectores do Claude. Para usar, conecte um servidor MCP de TickTick; enquanto isso, o plugin entrega a lista pronta para você copiar.
 
+## Balanço do mês (tarefa agendada)
+
+No app do Claude para computador, o professor oferece (no fim do nivelamento ou do `/ingles:rotina`) criar uma tarefa agendada: no dia 1 de cada mês, ela escreve no progresso o resumo do mês (aulas, notas, erros superados, vocabulário novo, ritmo da rotina), conta a revisão atrasada e te avisa com um resumo. Se você abrir o `/ingles:progresso` e a tarefa ainda não existir, ele recomenda agendar em uma linha.
+
+Num Projeto, a tarefa roda no seu computador, porque é ali que está a pasta do curso, e aparece em **Scheduled**, na barra lateral. Ela só roda com o app aberto e o computador ligado (se o app estiver fechado na hora, roda quando ele abrir) e grava no progresso sem você olhando, então precisa de permissão para editar arquivos.
+
+A revisão espaçada não vira tarefa agendada, para não abrir uma conversa por dia: o lembrete diário fica na sua agenda, pelo `/ingles:agenda`.
+
 ## Usar com um Projeto do Claude
 
 Um Projeto do Claude deixa todas as aulas num lugar só. Crie um projeto (por exemplo, "Curso de inglês"), ligue a pasta do curso em **Context > Add > Link local folder** e cole isto nas instruções do projeto:
@@ -159,15 +167,15 @@ skills/
 │   │   ├── interferencia-ptbr.md    # erros típicos de brasileiros
 │   │   ├── voz.md                   # aula por voz, briefing e relatório
 │   │   ├── revisao-espacada.md      # intervalos de revisão e exportação para o Anki
-│   │   ├── licao-de-casa.md         # como montar a lição
+│   │   ├── licao-de-casa.md         # como montar a lição e fazer no chat
+│   │   ├── tarefas-agendadas.md     # balanço do mês agendado
 │   │   ├── rotina.md                # estudo fora da aula e ferramentas
 │   │   ├── agenda.md                # ler a agenda, sugerir e criar as tarefas
 │   │   ├── objetivos.md             # entrevista, trabalho, provas, fluência, do zero
 │   │   └── modelo-progresso.md      # formato do arquivo de progresso
 │   └── templates/
 │       ├── aula.md                  # registro de cada aula
-│       ├── briefing.md              # texto da aula por voz
-│       └── licao.html               # lição de casa interativa
+│       └── briefing.md              # texto da aula por voz
 └── <atalho>/SKILL.md                # um atalho por pasta: aula, salvar, anki... (/ingles:aula)
 scripts/
 └── empacotar.ps1                    # gera dist/ingles.zip, para testar o plugin no app antes de publicar

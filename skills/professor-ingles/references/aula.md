@@ -92,10 +92,10 @@ Velocidade com língua que ela **já domina**. Nada de vocabulário novo aqui. E
 2. Seu feedback: uma coisa que ela fez bem (específica), até três padrões para corrigir, as palavras novas e uma nota de 1 a 5 em cada dimensão (fluência, precisão, repertório, registro, objetivo), com uma frase de justificativa.
 3. Os arquivos, sem a pessoa precisar pedir:
    - `aulas/AulaN.md` seguindo `../templates/aula.md`;
-   - `licoes/AulaN-licao.html` seguindo `licao-de-casa.md`;
+   - `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, no chat, com `/ingles:licao`);
    - o `progresso.md` atualizado: erros recorrentes que entram e saem, vocabulário novo com datas de revisão, notas, próxima aula planejada e uma linha no histórico;
    - o `briefing.md` da próxima aula, se ela usa voz.
-4. Diga em duas linhas o que foi salvo e o que a lição cobre.
+4. Diga em duas linhas o que foi salvo e o que a lição cobre, sem mostrar os exercícios, e lembre que ela faz a lição com `/ingles:licao` daqui a um ou dois dias.
 
 ## Comandos durante a aula
 

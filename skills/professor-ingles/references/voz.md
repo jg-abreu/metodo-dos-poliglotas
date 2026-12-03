@@ -170,7 +170,7 @@ A aula pode estar em dois lugares:
 Em qualquer caso você **arquiva**, não dá a aula de novo:
 
 1. Monte `aulas/AulaN.md` seguindo `../templates/aula.md`. Se só tiver um relatório, sem a conversa, marque `registro: parcial`.
-2. Gere `licoes/AulaN-licao.html`.
+2. Gere `licoes/AulaN-licao.md` seguindo `licao-de-casa.md` (só salve; a pessoa faz depois, com `/ingles:licao`).
 3. Atualize o `progresso.md`: erros recorrentes, vocabulário com novas datas de revisão (itens marcados "não" voltam para 1 dia), notas, próxima aula e histórico.
 4. Se o nível falado for diferente do perfil, registre os dois (escrito e falado) e use o falado para calibrar as próximas aulas por voz.
 5. Gere o `briefing.md` da próxima aula.

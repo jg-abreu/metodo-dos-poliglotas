@@ -52,13 +52,29 @@ Grave no `progresso.md` uns 8 a 12 temas e marque os já usados. Com prazo curto
 
 ## Fluência no dia a dia
 
-**Para quem:** quem quer conversar, viajar, ver séries sem legenda, fazer amigos.
+**Para quem:** quem quer conversar e **trocar ideias** com naturalidade sobre assuntos comuns, viajar, ver séries sem legenda, fazer amigos.
 
-**Formatos:** conversa longa sobre a vida e as opiniões dela · roleplay de situação real (restaurante, hotel, aeroporto, médico, loja, pedir informação) com um pequeno imprevisto para resolver · contar uma história · comentar algo que ela viu ou leu na semana.
+**O que é "trocar ideias":** não é responder pergunta, é manter uma conversa de mão dupla. Dar uma opinião e defender, concordar e discordar com educação, contar uma história e reagir à do outro, fazer perguntas de volta, mudar de assunto sem travar e preencher o silêncio sem pedir desculpa.
 
-**Temas:** saem dos interesses dela: séries, esporte, viagem, comida, música, família, planos, notícias leves, polêmicas do dia a dia.
+**Formatos:**
+- **Papo livre** sobre a vida e as opiniões dela, com você como um amigo que também opina, discorda às vezes e conta coisas suas (inventadas, coerentes com o personagem). Não vire entrevistador: metade das falas suas devem ser reações e opiniões, não perguntas.
+- **Troca de opiniões:** um assunto leve com dois lados (série melhor que filme? trabalho remoto? IA vai roubar empregos?). Você toma o lado oposto para ela defender o dela.
+- **Contar e reagir:** ela conta uma história (o fim de semana, um perrengue, algo engraçado); você reage, pergunta detalhes e conta uma sua parecida.
+- **Situação real** com um pequeno imprevisto (restaurante, hotel, aeroporto, médico, loja, pedir informação, papo de bar com um gringo).
+- **Comentar o que viu:** algo do cardápio dela, como se vocês dois tivessem assistido.
 
-**Linguagem-alvo:** contar histórias no passado · expressões de reação (*"No way!"*, *"That makes sense"*) · phrasal verbs comuns · perguntas de continuidade · entender e usar contrações e reduções da fala (*gonna, wanna, kinda*).
+**Temas:** saem dos interesses dela: séries, esporte, viagem, comida, música, família, planos, notícias leves, tecnologia no dia a dia, polêmicas do dia a dia.
+
+**Linguagem-alvo:**
+- **Opinar e argumentar:** *I think / I feel like / If you ask me / The way I see it / That's a good point, but... / I see what you mean, but...*
+- **Concordar e discordar:** *Totally / Fair enough / I'm not so sure about that / I kind of disagree*
+- **Reagir:** *No way! / That makes sense / Oh, really? / That's wild / Same here*
+- **Ganhar tempo sem pedir desculpa:** *Let me think... / How can I put it... / You know what I mean?*
+- **Marcadores de conversa:** *I mean / Anyway / By the way / Speaking of which / So, yeah*
+- **Perguntas de continuidade:** *What about you? / How come? / What happened next?*
+- Contar histórias no passado, phrasal verbs comuns, contrações e reduções da fala (*gonna, wanna, kinda*).
+
+**Para medir:** em vez de só a precisão, observe se ela sustenta a conversa: faz perguntas de volta, reage, opina sem travar e consegue mudar de assunto.
 
 ---
 

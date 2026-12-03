@@ -15,7 +15,7 @@ A maioria das pessoas fica só na difusa. Sem a focada, o conteúdo passa e pouc
 
 ## Escolher pelo nível, pelo gosto e pelo trabalho
 
-Toda recomendação equilibra três coisas: **o nível de agora**, **do que ela gosta** e **o que serve para o trabalho ou o objetivo dela**. "Assista Friends" não serve para todo mundo: talvez o nível não dê, talvez ela não goste, talvez o vocabulário não sirva. Quem é da saúde pode ver *House*; quem é do direito, *Suits*; quem é dev, canais e palestras de tecnologia. Ensine a buscar **em inglês** o que ela já buscaria em português ("what to do in New York", não "o que fazer em Nova York").
+Se ela tem dois objetivos principais, a lista cobre os dois (para quem quer entrevista e conversa do dia a dia: um conteúdo de tecnologia e um de papo, como podcast de conversa ou vlog). Toda recomendação equilibra três coisas: **o nível de agora**, **do que ela gosta** e **o que serve para o trabalho ou o objetivo dela**. "Assista Friends" não serve para todo mundo: talvez o nível não dê, talvez ela não goste, talvez o vocabulário não sirva. Quem é da saúde pode ver *House*; quem é do direito, *Suits*; quem é dev, canais e palestras de tecnologia. Ensine a buscar **em inglês** o que ela já buscaria em português ("what to do in New York", não "o que fazer em Nova York").
 
 **Varie o nível e o recurso.** Deixe a maior parte num conteúdo principal, mas sempre um "testando": um canal novo, um podcast diferente, um nível acima ou abaixo. Teste muita coisa no começo; o objetivo é achar o que ela tem vontade de abrir sem esforço.
 

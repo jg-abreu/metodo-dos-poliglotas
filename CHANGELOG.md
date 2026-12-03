@@ -4,6 +4,12 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.1.0] - 2026-12-03
+
+### Adicionado
+- Até dois objetivos principais com o mesmo peso (por exemplo, entrevista em tecnologia e fluência no dia a dia). As práticas alternam entre os dois, o banco de temas cobre os dois e o `/ingles:assistir` recomenda conteúdo para os dois. O `/ingles:ajustar` soma um segundo objetivo.
+- O objetivo "Fluência no dia a dia" agora cobre **trocar ideias**: papo livre com você opinando e discordando como um amigo, troca de opiniões em que você toma o lado oposto, contar e reagir. Também entram frases para opinar, concordar e discordar, reagir, ganhar tempo sem pedir desculpa e manter a conversa andando, e um jeito de medir se ela sustenta a conversa.
+
 ## [2.0.0] - 2026-12-03
 
 ### Alterado

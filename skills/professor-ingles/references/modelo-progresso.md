@@ -10,7 +10,7 @@ Seções que ainda não fazem sentido podem ficar com "—" até serem usadas. N
 _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso: 2_
 
 ## Perfil
-- **Objetivo:** <principal> (secundários: <...>)
+- **Objetivo:** <principal> — ou dois com o mesmo peso: (1) <...>; (2) <...> (secundários: <...>)
 - **Contexto:** <o que faz, área, com quem fala em inglês, o que quer conseguir explicar>
 - **Prazo:** <data e motivo, ou "contínuo">
 - **Nível:** escrito <CEFR> · falado <CEFR ou "não medido"> — _avaliado em AAAA-MM-DD_
@@ -31,7 +31,7 @@ _Última atualização: AAAA-MM-DD · Aulas feitas: <n> · Formato do progresso:
 | Precisão (gramática, preposições, artigos) | — | |
 | Repertório (vocabulário, collocations) | — | |
 | Registro (adequação ao contexto) | — | |
-| Objetivo (<ex.: entrevista>) | — | |
+| Objetivo (<ex.: entrevista; com dois, "entrevista e conversa">) | — | |
 
 **Histórico de notas:** _(Aula N: F/P/R/Reg/Obj)_
 

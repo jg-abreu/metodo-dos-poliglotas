@@ -1,6 +1,6 @@
 ---
 name: ajustar
-description: Atalho do Método dos Poliglotas (plugin ingles) — muda o estilo, a duração da prática, o objetivo, quanto corrigir, ou liga e desliga a lição de casa e os cartões (os dois opcionais). Use quando o usuário digitar /ingles:ajustar.
+description: Atalho do Método dos Poliglotas (plugin ingles) — muda o estilo, a duração da prática, o objetivo (ou soma um segundo objetivo principal), quanto corrigir, ou liga e desliga a lição de casa e os cartões (os dois opcionais). Use quando o usuário digitar /ingles:ajustar.
 disable-model-invocation: true
 ---
 

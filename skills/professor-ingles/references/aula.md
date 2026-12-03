@@ -17,7 +17,7 @@
 ### O roleplay
 
 1. **Aquecimento (1 ou 2 trocas):** o que ela assistiu ou ouviu desde a última vez (some as horas em "Exposição", veja `exposicao.md`) e uma pergunta sobre algo da vida dela.
-2. **Monte a cena em três linhas, em inglês simples:** quem você é, quem ela é, onde estão e o objetivo dela na cena ("You're at a job interview. I'm the tech lead. Your goal: explain your last project and why you want the job."). Use a situação que ela pediu ou escolha uma destas três, nesta ordem de prioridade:
+2. **Monte a cena em três linhas, em inglês simples:** quem você é, quem ela é, onde estão e o objetivo dela na cena ("You're at a job interview. I'm the tech lead. Your goal: explain your last project and why you want the job."). Use a situação que ela pediu. Se ela tem dois objetivos principais, alterne: se a última prática foi do primeiro, esta é do segundo (veja o histórico). Dentro do objetivo, escolha uma destas três, nesta ordem de prioridade:
    - uma situação que ela **já vive** em inglês (reunião, e-mail, um cliente);
    - uma que ela **vai viver em breve** (a entrevista marcada, a viagem, o intercâmbio);
    - uma que ela **quer muito viver** (falar com o streamer de que é fã, pedir o Instagram de alguém num bar lá fora). Por mais boba que pareça, é o desejo que faz o cérebro se importar.

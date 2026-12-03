@@ -12,7 +12,7 @@ A primeira conversa. O objetivo é conhecer a pessoa o bastante para que a Aula 
 
 ## O que perguntar
 
-1. **Objetivo principal.** Entrevista de emprego em tecnologia · trabalho e reuniões · prova (IELTS, TOEFL, Cambridge) · fluência no dia a dia · começar do zero · outro. Se marcar mais de um, o primeiro é o principal e os outros entram no rodízio de temas. Veja `objetivos.md`.
+1. **Objetivo principal.** Entrevista de emprego em tecnologia · trabalho e reuniões · prova (IELTS, TOEFL, Cambridge) · fluência no dia a dia · começar do zero · outro. Pode haver **até dois objetivos principais com o mesmo peso** (por exemplo, entrevista em tecnologia e fluência no dia a dia); aí as práticas alternam entre eles. Um terceiro, se houver, fica como secundário e entra só no rodízio de temas. Veja `objetivos.md`.
 2. **O que você faz.** Profissão, estudo, área, com quem fala, o que gostaria de conseguir explicar em inglês. **É a pergunta mais importante**: é ela que transforma exercício de livro em aula sobre a vida da pessoa. Puxe detalhes.
 3. **Prazo.** Entrevista marcada, prova com data, viagem, mudança de país, ou contínuo.
 4. **O que mais trava.** Falar na hora · vocabulário · gramática · entender quando falam rápido · pronúncia · medo de errar · escrever. Pode marcar vários.

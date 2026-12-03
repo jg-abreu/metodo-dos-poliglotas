@@ -21,13 +21,66 @@ Tudo fica salvo numa pasta no seu computador, e cada conversa continua de onde a
 
 O professor é um plugin chamado `ingles`. Uma instalação traz o professor e todos os atalhos.
 
-### No app do Claude (recomendado: tem modo de voz)
+### Recomendado: app do Claude + um Projeto
 
-1. Nas configurações, deixe ligada a criação e edição de arquivos (execução de código).
-2. Em **Customize > Plugins**, clique em **Add > Add marketplace** e cole `jg-abreu/professor-ingles`. Depois instale o plugin **ingles**.
-3. Crie uma pasta para o curso (por exemplo, `Documentos\Inglês`) e converse com o Claude **dentro dessa pasta**. É lá que ficam seu progresso, suas aulas e suas lições.
+O jeito recomendado é instalar o plugin no app do Claude para computador e usar o professor dentro de um **Projeto**:
 
-Plugins instalados no app também aparecem no Claude Code da mesma conta. Os nomes dos menus podem mudar entre versões do app.
+- todas as aulas ficam juntas, com as mesmas instruções, e a lista do Projeto vira o histórico do curso;
+- a pasta do curso fica ligada ao Projeto, então toda conversa já começa lendo o seu progresso;
+- tem **modo de voz** para as aulas e o shadowing;
+- a lição de casa abre **um item por vez num popup**, com correção na hora;
+- o **balanço do mês** fica agendado e roda dentro do Projeto.
+
+Antes de começar, deixe ligada nas configurações a criação e edição de arquivos (execução de código). Os nomes dos menus podem mudar entre versões do app.
+
+**1. Adicione o marketplace.** Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/professor-ingles` e clique em **Sync**.
+
+![Adicionar o marketplace jg-abreu/professor-ingles](docs/prints/01-marketplace.png)
+
+**2. Adicione o plugin Ingles.** Ele aparece na lista de plugins. Na página dele dá para ver os atalhos e a versão instalada.
+
+![Página do plugin Ingles instalado](docs/prints/02-plugin.png)
+
+**3. Crie um Projeto.** Em **Projects > New project**, dê um nome (por exemplo, "Curso de Inglês") e clique em **Create project**.
+
+![Criar o Projeto Curso de Inglês](docs/prints/03-projeto.png)
+
+**4. Ligue a pasta do curso ao Projeto.** Na página do Projeto, em **Context**, clique em **Add > Link local folder**.
+
+![Ligar uma pasta local ao Projeto](docs/prints/04-ligar-pasta.png)
+
+Escolha a pasta onde vão ficar seu progresso, suas aulas e suas lições (por exemplo, `Documentos\ingles`; pode ser uma pasta vazia).
+
+![Escolher a pasta do curso](docs/prints/05-pasta.png)
+
+Quando o app perguntar se o Claude pode alterar arquivos nessa pasta, escolha **Always allow**. Sem isso, o professor lê o progresso mas não consegue salvar a aula.
+
+![Permitir que o Claude altere os arquivos da pasta](docs/prints/06-permissao.png)
+
+**5. Cole as instruções do Projeto.** Clique em **Instructions > Edit** e cole:
+
+```
+Toda conversa neste projeto é uma aula do meu curso de inglês.
+Use o plugin "ingles" (skill professor-ingles) desde a primeira mensagem.
+Leia e salve o progresso (progresso.md) na pasta do curso desta conversa,
+seguindo as regras do professor para escolher a pasta.
+Use uma conversa nova para cada aula ou sessão de shadowing.
+Fora da aula, responda em português do Brasil.
+```
+
+**6. Teste.** Numa conversa nova do Projeto, digite `/ingles`: a lista de atalhos aparece. Comece por `/ingles:nivelamento`.
+
+![Atalhos do professor numa conversa do Projeto](docs/prints/07-atalhos.png)
+
+Cada conversa ganha um nome com a data, como `Aula - (01/12/2026)`.
+
+**Não coloque o progresso nos arquivos do Projeto** (em Context, como arquivo enviado). Ali o Claude só lê, não atualiza: o professor leria o progresso, mas não conseguiria salvar a aula. O progresso fica na pasta ligada.
+
+Plugins instalados no app também aparecem no Claude Code da mesma conta.
+
+### Sem Projeto
+
+Também funciona numa conversa comum do app aberta na pasta do curso: o professor procura o progresso na pasta da conversa. Você só perde as instruções fixas e as aulas agrupadas.
 
 ### No Claude Code
 
@@ -77,7 +130,7 @@ Digite `/ingles` para ver todos na lista de comandos.
 | `/ingles:shadowing` | Prepara uma sessão de shadowing para fazer por voz |
 | `/ingles:salvar` | Salva a aula que você acabou de ter |
 | `/ingles:briefing` | Gera um texto para ter a aula por voz no celular |
-| `/ingles:licao` | Gera a lição de casa ou corrige a que você fez |
+| `/ingles:licao` | Faz a lição de casa no chat, um item por vez, e corrige na hora |
 | `/ingles:anki` | Revisão espaçada estilo Anki aqui na conversa (`/ingles:anki exportar` gera o arquivo para o Anki) |
 | `/ingles:rotina` | Monta ou ajusta sua rotina de estudo |
 | `/ingles:agenda` | Lê sua agenda, sugere onde encaixar aulas, lições e rotina, e cria as tarefas |
@@ -99,6 +152,14 @@ Falar é o que mais treina a fluência. No app do Claude, numa conversa dentro d
 
 Se você está começando do zero (A0 a A2), o professor recomenda as três primeiras aulas por texto: dá para reler e ir no seu ritmo.
 
+## Lição de casa
+
+No fim de cada aula, o professor monta a lição com os seus erros e o vocabulário daquela aula, mas não mostra os exercícios: a ideia é você tentar lembrar sozinho um ou dois dias depois. Quando for fazer, digite `/ingles:licao`. Cada item abre num popup; escreva a resposta no campo de texto, peça uma dica ou pule. A correção vem logo depois de cada resposta, e no fim você vê o placar e o que mais vale treinar. Os itens errados voltam para a revisão espaçada.
+
+![Um item da lição de casa no popup, com as opções de dica e de pular](docs/prints/08-licao.png)
+
+Os itens longos (tradução de ida e volta, resposta livre e o exercício de falar) ficam no chat normal. Onde o popup não existir, a lição aparece inteira como um formulário, e você responde tudo numa mensagem só.
+
 ## Agenda
 
 O professor coloca na sua agenda as aulas, a lição de casa e a rotina (Anki, série, shadowing). Funciona com o app de tarefas ou calendário que você tiver conectado ao Claude (TickTick, Todoist, Google Calendar, Microsoft To Do…).
@@ -119,26 +180,11 @@ Na primeira vez (`/ingles:agenda`) ele pergunta se pode fazer isso sozinho daqui
 
 No app do Claude para computador, o professor oferece (no fim do nivelamento ou do `/ingles:rotina`) criar uma tarefa agendada: no dia 1 de cada mês, ela escreve no progresso o resumo do mês (aulas, notas, erros superados, vocabulário novo, ritmo da rotina), conta a revisão atrasada e te avisa com um resumo. Se você abrir o `/ingles:progresso` e a tarefa ainda não existir, ele recomenda agendar em uma linha.
 
-Num Projeto, a tarefa roda no seu computador, porque é ali que está a pasta do curso, e aparece em **Scheduled**, na barra lateral. Ela só roda com o app aberto e o computador ligado (se o app estiver fechado na hora, roda quando ele abrir) e grava no progresso sem você olhando, então precisa de permissão para editar arquivos.
+Num Projeto, a tarefa roda no seu computador, porque é ali que está a pasta do curso, e aparece em **Scheduled**, na barra lateral.
+
+![O balanço do mês em Scheduled, rodando neste computador, no Projeto Curso de Inglês](docs/prints/09-tarefa.png) Ela só roda com o app aberto e o computador ligado (se o app estiver fechado na hora, roda quando ele abrir) e grava no progresso sem você olhando, então precisa de permissão para editar arquivos.
 
 A revisão espaçada não vira tarefa agendada, para não abrir uma conversa por dia: o lembrete diário fica na sua agenda, pelo `/ingles:agenda`.
-
-## Usar com um Projeto do Claude
-
-Um Projeto do Claude deixa todas as aulas num lugar só. Crie um projeto (por exemplo, "Curso de inglês"), ligue a pasta do curso em **Context > Add > Link local folder** e cole isto nas instruções do projeto:
-
-```
-Toda conversa neste projeto é uma aula do meu curso de inglês.
-Use o plugin "ingles" (skill professor-ingles) desde a primeira mensagem.
-Leia e salve o progresso (progresso.md) na pasta do curso desta conversa,
-seguindo as regras do professor para escolher a pasta.
-Use uma conversa nova para cada aula ou sessão de shadowing.
-Fora da aula, responda em português do Brasil.
-```
-
-Cada conversa ganha um nome com a data, como `Aula - (01/12/2026)`, e a lista do projeto vira o histórico das suas aulas.
-
-**Não coloque o progresso nos arquivos do projeto.** Ali o Claude só lê, não atualiza: o professor leria o progresso, mas não conseguiria salvar a aula. O progresso fica na pasta do curso.
 
 ## O método
 

@@ -4,6 +4,11 @@ Todas as mudanças relevantes do projeto ficam aqui. O formato segue o [Keep a C
 
 ## [Não lançado]
 
+## [2.1.2] - 2026-12-03
+
+### Alterado
+- O repositório passou a se chamar `jg-abreu/metodo-dos-poliglotas`, o nome do produto. Os links do README, do changelog e do `plugin.json` apontam para o endereço novo. O nome do marketplace (`professor-ingles`), o do plugin (`ingles`), o da skill e a pasta do curso (`~/.professor-ingles/`) continuam os mesmos, então quem já instalou não precisa fazer nada.
+
 ## [2.1.1] - 2026-12-03
 
 ### Alterado
@@ -103,9 +108,15 @@ Primeira versão lançada.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
 
-[Não lançado]: https://github.com/jg-abreu/professor-ingles/compare/v1.1.0...HEAD
-[1.1.0]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.1.0
-[1.0.4]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.4
-[1.0.3]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.3
-[1.0.2]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.2
-[1.0.1]: https://github.com/jg-abreu/professor-ingles/releases/tag/v1.0.1
+[Não lançado]: https://github.com/jg-abreu/metodo-dos-poliglotas/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.2
+[2.1.1]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.1
+[2.1.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.0
+[2.0.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.0.0
+[1.3.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.3.0
+[1.2.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.2.0
+[1.1.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.1.0
+[1.0.4]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.4
+[1.0.3]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.3
+[1.0.2]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.2
+[1.0.1]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.1

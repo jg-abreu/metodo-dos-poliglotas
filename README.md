@@ -34,9 +34,9 @@ O jeito recomendado é instalar o plugin no app do Claude para computador e usar
 
 Antes de começar, deixe ligada nas configurações a criação e edição de arquivos (execução de código). Os nomes dos menus podem mudar entre versões do app.
 
-**1. Adicione o marketplace.** Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/professor-ingles` e clique em **Sync**.
+**1. Adicione o marketplace.** Em **Plugins**, clique em **Add > Add marketplace**, cole `jg-abreu/metodo-dos-poliglotas` e clique em **Sync**.
 
-![Adicionar o marketplace jg-abreu/professor-ingles](docs/prints/01-marketplace.png)
+![Adicionar o marketplace jg-abreu/metodo-dos-poliglotas](docs/prints/01-marketplace.png)
 
 **2. Adicione o plugin Ingles.** Ele aparece na lista de plugins. Na página dele dá para ver os atalhos e a versão instalada.
 
@@ -86,7 +86,7 @@ Também funciona numa conversa comum do app aberta na pasta do curso: o plugin p
 ### No Claude Code
 
 ```
-/plugin marketplace add jg-abreu/professor-ingles
+/plugin marketplace add jg-abreu/metodo-dos-poliglotas
 /plugin install ingles@professor-ingles
 ```
 
@@ -107,7 +107,9 @@ O plugin procura o progresso primeiro na pasta da conversa e depois em `~/.profe
 
 ### Atualizar
 
-O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/professor-ingles/releases). Se o formato do seu progresso mudar, o professor atualiza o arquivo na próxima conversa sem apagar nada.
+O plugin se atualiza pelo marketplace. O que mudou em cada versão está no [CHANGELOG.md](CHANGELOG.md) e nas [releases](https://github.com/jg-abreu/metodo-dos-poliglotas/releases). Se o formato do seu progresso mudar, o professor atualiza o arquivo na próxima conversa sem apagar nada.
+
+O repositório se chamava `jg-abreu/professor-ingles`. Se você adicionou o marketplace com esse nome, não precisa fazer nada: o GitHub redireciona o endereço antigo, e o plugin continua sendo `ingles@professor-ingles`.
 
 ## Como usar
 

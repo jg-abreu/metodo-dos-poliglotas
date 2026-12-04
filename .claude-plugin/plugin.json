@@ -1,12 +1,12 @@
 {
   "name": "ingles",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Método dos Poliglotas: inglês para brasileiros do jeito que os poliglotas aprendem, do zero ao avançado. Recomenda séries, vídeos e podcasts no seu nível, soma as horas de exposição, guarda as frases que você pega, faz roleplay e shadowing por texto ou voz, corrige, gera lição de casa e salva o progresso entre conversas. Anki opcional.",
   "author": {
     "name": "João Abreu"
   },
-  "homepage": "https://github.com/jg-abreu/professor-ingles",
-  "repository": "https://github.com/jg-abreu/professor-ingles",
+  "homepage": "https://github.com/jg-abreu/metodo-dos-poliglotas",
+  "repository": "https://github.com/jg-abreu/metodo-dos-poliglotas",
   "license": "MIT",
   "keywords": [
     "ingles",

@@ -108,7 +108,13 @@ Primeira versão lançada.
 - Arquivo de progresso (`progresso.md` na pasta do curso). **Formato do progresso: 1.**
 - Onze atalhos (`/ingles:aula`, `/ingles:salvar`, `/ingles:shadowing`...).
 
-[Não lançado]: https://github.com/jg-abreu/metodo-dos-poliglotas/compare/v1.1.0...HEAD
+[Não lançado]: https://github.com/jg-abreu/metodo-dos-poliglotas/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.2
+[2.1.1]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.1
+[2.1.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.1.0
+[2.0.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v2.0.0
+[1.3.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.3.0
+[1.2.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.2.0
 [1.1.0]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.1.0
 [1.0.4]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.4
 [1.0.3]: https://github.com/jg-abreu/metodo-dos-poliglotas/releases/tag/v1.0.3
